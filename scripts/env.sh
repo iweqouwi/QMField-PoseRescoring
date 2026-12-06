@@ -23,5 +23,14 @@ export POSE_RANKER_POOL="$REPO_ROOT/data/prepared"
 export POSEOPS_STATE_ROOT="$REPO_ROOT/state"
 
 #: interpreter; override with ``PYTHON=/path/to/python``
-PYTHON="${PYTHON:-python}"
+if [ -z "${PYTHON:-}" ]; then
+    if command -v python >/dev/null 2>&1; then
+        PYTHON=python
+    elif command -v python3 >/dev/null 2>&1; then
+        PYTHON=python3
+    else
+        echo "no Python interpreter found; set PYTHON=/path/to/python" >&2
+        return 1
+    fi
+fi
 export PYTHON
