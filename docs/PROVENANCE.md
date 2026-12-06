@@ -2,13 +2,9 @@
 
 ## Source tree
 
-The release was extracted from the internal project root
-
-```
-/root/data-fs/bljiao/Project_Houkun/downstream_pose
-```
-
-on 2026-12-06. The internal tree is not a git repository, so no commit identifier
+The release was extracted on 2026-12-06 from the internal project root
+`<project root>/downstream_pose` on the build server.  The build server layout is
+not reproduced here because it is not part of the scientific record. The internal tree is not a git repository, so no commit identifier
 exists; provenance is established by SHA-256 instead.
 
 ## File-level binding
@@ -44,9 +40,9 @@ record.
 | `models/` | `models/` |
 | `data/e2/` | `manuscript/current_round_analysis/module_I/expansion_20261027/` (selected files) |
 | `data/e2/eligibility.csv` | `manuscript/current_round_analysis/module_I/unified_model_20261026/external_revised_rmsd_gated_v1/eligibility.csv` |
-| `data/casf/` | `/root/mydataset/downstream_pose_pipeline_state/casf/` |
-| `data/quantum_evidence/` | `/root/mydataset/downstream_pose_pipeline_state/quantum_evidence/` (selected files) |
-| `data/baselines/` | `/root/mydataset/downstream_pose_pipeline_state/baselines/` (score caches only) |
+| `data/casf/` | `<pipeline state root>/casf/` |
+| `data/quantum_evidence/` | `<pipeline state root>/quantum_evidence/` (selected files) |
+| `data/baselines/` | `<pipeline state root>/baselines/` (score caches only) |
 | `evidence/FINAL_20261028/` | `manuscript/current_round_analysis/module_I/FINAL_20261028/` |
 
 ## Exclusions

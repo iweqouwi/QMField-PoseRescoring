@@ -19,7 +19,7 @@ density-prediction half is released separately as `PLSurfaceStage1`.
 
 | Change | Reason |
 |---|---|
-| `pose_ranker.paths` defaults rebased to the repository layout (`data/e2`, `data/casf`, `data/baselines`, `evidence/...`) | the internal tree pointed at `/root/mydataset/...` and `manuscript/...` |
+| `pose_ranker.paths` defaults rebased to the repository layout (`data/e2`, `data/casf`, `data/baselines`, `evidence/...`) | the internal tree pointed at the build-server state root and `manuscript/...` |
 | `pipeline_state.STATE_ROOT` defaults to `<repo>/state` | same; the production state is not part of this release |
 | Removed `pose_ranker/tensors.py` and `pose_ranker/isolation.py` | both call the production pipeline (`poseops`, `fw_common`), which is not shipped; their outputs (tensors and the four-layer certificate) are shipped instead |
 | Removed the `isolate` and `tensors` CLI subcommands | corresponding modules removed |
