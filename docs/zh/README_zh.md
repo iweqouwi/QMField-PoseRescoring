@@ -3,7 +3,7 @@
 本仓库是投稿 **“Rapid QM/MM electron density prediction for protein–ligand
 interfaces and pose rescoring”**（*Bioinformatics*，Original Paper，R2）中
 **位姿重打分**部分的代码、权重与冻结证据。电子结构/密度预测部分见
-[`PLSurfaceStage1`](https://github.com/iweqouwi/PLSurfaceStage1)，数据集见
+[`PLSurfaceStage1_review_release_v1`](https://github.com/iweqouwi/PLSurfaceStage1_review_release_v1)，数据集见
 [doi:10.5281/zenodo.22144811](https://doi.org/10.5281/zenodo.22144811)。
 
 ## 内容

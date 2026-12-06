@@ -9,7 +9,7 @@ Code, trained weights and frozen evidence for the **pose-rescoring** component o
 > *Bioinformatics* (Original Paper, Structural Bioinformatics), submission R2, 2026.
 
 The companion repository for the density-prediction half of the paper is
-[`PLSurfaceStage1`](https://github.com/iweqouwi/PLSurfaceStage1); the QMField v1 data
+[`PLSurfaceStage1_review_release_v1`](https://github.com/iweqouwi/PLSurfaceStage1_review_release_v1); the QMField v1 data
 are archived at [doi:10.5281/zenodo.22144811](https://doi.org/10.5281/zenodo.22144811).
 
 This repository contains **only the pose-ranking half**: the four-layer isolated
