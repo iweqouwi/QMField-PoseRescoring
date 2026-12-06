@@ -1,0 +1,769 @@
+{
+  "case_id": "1vso",
+  "identity": {
+    "decoys": "6e7103328a42d8b5d6ccaa30a454b734e29c763726e91b436686e57d82f90bf4",
+    "arrays": "e2890356d07abe7344fe7a5b05d3cf3e98df0ff2b8580419a25365a8adab484e",
+    "sidecar": "b1bbb91e415cfc3b861ae5f71f8e3d949dacf948e521e5b18ba63e114d20b935",
+    "version": "casf-official-v1"
+  },
+  "source": "casf_docking_power_280",
+  "official": {
+    "n_blocks": 71,
+    "n_scored": 71,
+    "hit_excl": true,
+    "hit_incl": true,
+    "top1": {
+      "name": "1vso_358",
+      "energy": -6.231,
+      "rmsd": 1.65
+    },
+    "best_decoy_rmsd": 0.3,
+    "n_decoys_within_2a": 20,
+    "native_energy": -5.666,
+    "native_name": "1vso_ligand",
+    "native_from_coreset": true
+  },
+  "mapping": {
+    "decoy_block0": {
+      "n_atoms": 38,
+      "n_amber": 38,
+      "element_sequence": true,
+      "bond_graph": true,
+      "ref_max_heavy_displacement_angs": 2.659200107415393,
+      "ref_median_heavy_displacement_angs": 0.42347612261969025
+    },
+    "crystal": {
+      "n_atoms": 38,
+      "n_amber": 38,
+      "element_sequence": true,
+      "bond_graph": true,
+      "ref_max_heavy_displacement_angs": 0.1994829211908184,
+      "ref_median_heavy_displacement_angs": 0.11162621922690094
+    }
+  },
+  "supported": true,
+  "candidates": [
+    {
+      "pose_id": "1vso_115",
+      "raw_id": "1vso_115",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.67,
+      "vina_kcal_mol": -5.335,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_115.npy",
+      "coords_sha256": "bec73be5f38ad485d5360e47b3b15411a320e936550a1318ec59b9b420d1af9f"
+    },
+    {
+      "pose_id": "1vso_174",
+      "raw_id": "1vso_174",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.07,
+      "vina_kcal_mol": -4.921,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_174.npy",
+      "coords_sha256": "4bce9aa39c56412973d2d45c03eec282a0d61b1ed6b49b121563da9aaa99bd84"
+    },
+    {
+      "pose_id": "1vso_198",
+      "raw_id": "1vso_198",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.58,
+      "vina_kcal_mol": -5.071,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_198.npy",
+      "coords_sha256": "d1eb2c46940a26522921a4b144f63949883f701d2ebfd5e4af3e9fe75c26e11f"
+    },
+    {
+      "pose_id": "1vso_214",
+      "raw_id": "1vso_214",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.1,
+      "vina_kcal_mol": -3.929,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_214.npy",
+      "coords_sha256": "eb87ceedb8180458d8c76a87cc6235ccc2bfd33c7c8a992ee63e4ca52f905255"
+    },
+    {
+      "pose_id": "1vso_219",
+      "raw_id": "1vso_219",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.88,
+      "vina_kcal_mol": -2.637,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_219.npy",
+      "coords_sha256": "886ae0dcf0fd04e4dc6b95a17bd2d159ba88e38eb8417ca716bc30cf47a13141"
+    },
+    {
+      "pose_id": "1vso_243",
+      "raw_id": "1vso_243",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.3,
+      "vina_kcal_mol": -4.5,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_243.npy",
+      "coords_sha256": "cbb4b621484104a492433db1c99a9e5818537fd06839664da2f4a995409ed177"
+    },
+    {
+      "pose_id": "1vso_254",
+      "raw_id": "1vso_254",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.99,
+      "vina_kcal_mol": -3.559,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_254.npy",
+      "coords_sha256": "0caa6a4507d791039df46348f79badbd856f6adc026484a6c2478f26521f5d69"
+    },
+    {
+      "pose_id": "1vso_273",
+      "raw_id": "1vso_273",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.96,
+      "vina_kcal_mol": -5.0,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_273.npy",
+      "coords_sha256": "0b1bcc086f3e0bc8e282f1b88c46a631bf88b4f81098221d7895d98719021b14"
+    },
+    {
+      "pose_id": "1vso_301",
+      "raw_id": "1vso_301",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.6,
+      "vina_kcal_mol": -5.103,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_301.npy",
+      "coords_sha256": "16d781e1b542b7627ca7b6d53e1f1c640f4cb3680a80d4c3339ddfb88ba7ce8c"
+    },
+    {
+      "pose_id": "1vso_310",
+      "raw_id": "1vso_310",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.84,
+      "vina_kcal_mol": -5.041,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_310.npy",
+      "coords_sha256": "8a059c5356e00f9dfc88e0bbd8378debd428315eb9a027a5f38865c319120e0d"
+    },
+    {
+      "pose_id": "1vso_358",
+      "raw_id": "1vso_358",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.65,
+      "vina_kcal_mol": -6.231,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_358.npy",
+      "coords_sha256": "2ddd9fe79dd38900d89d94bd4300b69e4f54a20a54f56f1cc1ad397df7f4dbb9"
+    },
+    {
+      "pose_id": "1vso_363",
+      "raw_id": "1vso_363",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.0,
+      "vina_kcal_mol": -5.947,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_363.npy",
+      "coords_sha256": "f7302abe6ac45bc4a459f575d2c0f0527a8ba4b51083327118cb27d2f294c0de"
+    },
+    {
+      "pose_id": "1vso_378",
+      "raw_id": "1vso_378",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.24,
+      "vina_kcal_mol": -5.827,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_378.npy",
+      "coords_sha256": "3ff2e6115790f749ed1b04afbe0c77bfe4835238282d2c453afa8721aa28fb36"
+    },
+    {
+      "pose_id": "1vso_379",
+      "raw_id": "1vso_379",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.5,
+      "vina_kcal_mol": -4.538,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_379.npy",
+      "coords_sha256": "d2fcd4cd416c354824c862e6acaaef4341e35315ed4429a3bb0c147e7e86da50"
+    },
+    {
+      "pose_id": "1vso_392",
+      "raw_id": "1vso_392",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.29,
+      "vina_kcal_mol": -5.396,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_392.npy",
+      "coords_sha256": "4926b069ae77b631d8b3adc1c6387d665233d8a3ee2259082cd864ed81384840"
+    },
+    {
+      "pose_id": "1vso_401",
+      "raw_id": "1vso_401",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.14,
+      "vina_kcal_mol": -3.578,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_401.npy",
+      "coords_sha256": "2decbf86f1f74bc0b183a57e0f84cc869b1fcc20473410e8d304aa25490158bd"
+    },
+    {
+      "pose_id": "1vso_407",
+      "raw_id": "1vso_407",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.53,
+      "vina_kcal_mol": -0.508,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_407.npy",
+      "coords_sha256": "1db29d1896b9600f52795e3562e37ca77d762601c7a008fed0efdf7bdfad30bf"
+    },
+    {
+      "pose_id": "1vso_424",
+      "raw_id": "1vso_424",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.92,
+      "vina_kcal_mol": -1.413,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_424.npy",
+      "coords_sha256": "972e9eb8529ebe4f6f47fa7e12ca73aad864c7206f2e38c86b1d8008b094e20e"
+    },
+    {
+      "pose_id": "1vso_433",
+      "raw_id": "1vso_433",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.05,
+      "vina_kcal_mol": -0.507,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_433.npy",
+      "coords_sha256": "c6f44e61f23f35e3877321d9647cc98c2dc31addad995d259be0eadee57fea16"
+    },
+    {
+      "pose_id": "1vso_436",
+      "raw_id": "1vso_436",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.93,
+      "vina_kcal_mol": -0.272,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_436.npy",
+      "coords_sha256": "df8fba061f0a93245676aad952deb8182d44ee3f559e4ef400a4cab56eb85d7e"
+    },
+    {
+      "pose_id": "1vso_439",
+      "raw_id": "1vso_439",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.24,
+      "vina_kcal_mol": -4.538,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_439.npy",
+      "coords_sha256": "c3e13676bf9c47e7fea3fef46e8241cfdebe4a55df915563b55c51d929a4a4bb"
+    },
+    {
+      "pose_id": "1vso_444",
+      "raw_id": "1vso_444",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.43,
+      "vina_kcal_mol": 0.922,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_444.npy",
+      "coords_sha256": "c2a57aa430720975b7caec1cab394a7919150a846a5b6a30459c94c2d0ebadfc"
+    },
+    {
+      "pose_id": "1vso_445",
+      "raw_id": "1vso_445",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.19,
+      "vina_kcal_mol": 3.489,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_445.npy",
+      "coords_sha256": "3c44cd49545f34651b0d5f469e1e1e53c1be1e6b13dc26cec02d5cf8bcde8a28"
+    },
+    {
+      "pose_id": "1vso_449",
+      "raw_id": "1vso_449",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.28,
+      "vina_kcal_mol": 1.052,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_449.npy",
+      "coords_sha256": "37a66bfa5904b6ffaa21596fa9824f3f82e01ca14114b58ff0eb9554e6fc1294"
+    },
+    {
+      "pose_id": "1vso_461",
+      "raw_id": "1vso_461",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.16,
+      "vina_kcal_mol": -0.17,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_461.npy",
+      "coords_sha256": "1aa67a917e33d545f8e476b9be49fc4a7ee225fe58b1a8c5afc55fadf35f9911"
+    },
+    {
+      "pose_id": "1vso_470",
+      "raw_id": "1vso_470",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.04,
+      "vina_kcal_mol": -1.908,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_470.npy",
+      "coords_sha256": "47f6a804d82dc899b479a06959794e52241c5343937b19abfa842141a1c3580a"
+    },
+    {
+      "pose_id": "1vso_487",
+      "raw_id": "1vso_487",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.75,
+      "vina_kcal_mol": 2.523,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_487.npy",
+      "coords_sha256": "412c913460d52abdaca59dd674eecd0c02b3835ee3ca90f3477e0c4e0421da5d"
+    },
+    {
+      "pose_id": "1vso_493",
+      "raw_id": "1vso_493",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.8,
+      "vina_kcal_mol": -0.616,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_493.npy",
+      "coords_sha256": "6109df27a24da0f22f15256d7297c9d17e835674b1a3258d570db32c43a006e3"
+    },
+    {
+      "pose_id": "1vso_494",
+      "raw_id": "1vso_494",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.18,
+      "vina_kcal_mol": -2.774,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_494.npy",
+      "coords_sha256": "98fe48247538440e5ea05624064acca0951cf9c1618526654e495620122cd16e"
+    },
+    {
+      "pose_id": "1vso_496",
+      "raw_id": "1vso_496",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.2,
+      "vina_kcal_mol": 9.474,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_496.npy",
+      "coords_sha256": "5454853f4a13bb7e9fe278da08fc14e627a9b9376b697f8d61efe4587fa76338"
+    },
+    {
+      "pose_id": "1vso_497",
+      "raw_id": "1vso_497",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.67,
+      "vina_kcal_mol": -1.151,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_497.npy",
+      "coords_sha256": "519dc0be50a72bae3930a22d32a446d1610b1f5a2276ee5c1469f54ffc118bcc"
+    },
+    {
+      "pose_id": "1vso_501",
+      "raw_id": "1vso_501",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.34,
+      "vina_kcal_mol": -0.91,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_501.npy",
+      "coords_sha256": "518e148bc12328097c6730458e0e5989212171ec81bc4dc1b4573906a138af4a"
+    },
+    {
+      "pose_id": "1vso_516",
+      "raw_id": "1vso_516",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.87,
+      "vina_kcal_mol": 7.387,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_516.npy",
+      "coords_sha256": "79e4614cdd4f28432be98f95cbf530b974df0d80a5c98d34037ea2c81147710f"
+    },
+    {
+      "pose_id": "1vso_522",
+      "raw_id": "1vso_522",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.81,
+      "vina_kcal_mol": -0.166,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_522.npy",
+      "coords_sha256": "a7a5185890760b3a851ad134593649ab360fd63e84c0430d252a43eace543a3d"
+    },
+    {
+      "pose_id": "1vso_545",
+      "raw_id": "1vso_545",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.94,
+      "vina_kcal_mol": 0.522,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_545.npy",
+      "coords_sha256": "370917679162de017f2baff1bd4e6cb37eb9b717ea19af03e908e326104d563e"
+    },
+    {
+      "pose_id": "1vso_547",
+      "raw_id": "1vso_547",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.17,
+      "vina_kcal_mol": 4.335,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_547.npy",
+      "coords_sha256": "77534c5052b27d31bc053114f7dbbe3215629f8c7f3a3d21d119db79b2205fa4"
+    },
+    {
+      "pose_id": "1vso_549",
+      "raw_id": "1vso_549",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.22,
+      "vina_kcal_mol": -3.713,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_549.npy",
+      "coords_sha256": "696d389b2ebf02cb21b2595fd5725cd9d6de86993457761c041fc603d99f3e64"
+    },
+    {
+      "pose_id": "1vso_557",
+      "raw_id": "1vso_557",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.3,
+      "vina_kcal_mol": -2.982,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_557.npy",
+      "coords_sha256": "7ad2ec630a4c732617c690ac121c9e5f447f43f962a1be831f26adaa8cd8be63"
+    },
+    {
+      "pose_id": "1vso_558",
+      "raw_id": "1vso_558",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.66,
+      "vina_kcal_mol": -4.215,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_558.npy",
+      "coords_sha256": "436877909af4cc0ffcf48fa9c3ac4dcc27f617d68d5822a95133de7da5e53701"
+    },
+    {
+      "pose_id": "1vso_571",
+      "raw_id": "1vso_571",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.36,
+      "vina_kcal_mol": -1.786,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_571.npy",
+      "coords_sha256": "782ab4ab55c9d982f9470b7f75e28329ba6183413e29672605f73816b0d47edf"
+    },
+    {
+      "pose_id": "1vso_573",
+      "raw_id": "1vso_573",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.83,
+      "vina_kcal_mol": -1.432,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_573.npy",
+      "coords_sha256": "e88fcfde1897dce17db0845a138929f1be021f3d810ed2452aaf042668e54d2f"
+    },
+    {
+      "pose_id": "1vso_575",
+      "raw_id": "1vso_575",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.9,
+      "vina_kcal_mol": -2.37,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_575.npy",
+      "coords_sha256": "13cbdbb2a595a6c2b2253d0005b26355d48fb78cfff607bb8b61b4e8c0f790fd"
+    },
+    {
+      "pose_id": "1vso_577",
+      "raw_id": "1vso_577",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.66,
+      "vina_kcal_mol": 0.972,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_577.npy",
+      "coords_sha256": "86062c613ab43c91028cc995fcfdce0329b56c40759fcda3ce9f43733e1d5a40"
+    },
+    {
+      "pose_id": "1vso_579",
+      "raw_id": "1vso_579",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.5,
+      "vina_kcal_mol": 2.361,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_579.npy",
+      "coords_sha256": "6175b742ef5221c25426d3dfc3ff679dff269fe0709c007fff9f0ae58aab52d0"
+    },
+    {
+      "pose_id": "1vso_580",
+      "raw_id": "1vso_580",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.11,
+      "vina_kcal_mol": 0.99,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_580.npy",
+      "coords_sha256": "8232fde5e70d83261d60fa1812bd54c0ff8a47ac6081876011291c4d0dc652e8"
+    },
+    {
+      "pose_id": "1vso_581",
+      "raw_id": "1vso_581",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.25,
+      "vina_kcal_mol": -1.786,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_581.npy",
+      "coords_sha256": "17f05e75fbc0699ce907bb92078c00a3793ab9d44ed1df057fc85cc07f41f3b3"
+    },
+    {
+      "pose_id": "1vso_585",
+      "raw_id": "1vso_585",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.29,
+      "vina_kcal_mol": -3.224,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_585.npy",
+      "coords_sha256": "c64fbe9d6ac4af0baef828847b77e3154878e2e9f6614d4df1acca6de4685ffb"
+    },
+    {
+      "pose_id": "1vso_596",
+      "raw_id": "1vso_596",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.62,
+      "vina_kcal_mol": -2.006,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_596.npy",
+      "coords_sha256": "01e22fcdca0f69061bd0cb2c944e185596c01a410384cd0c576510b4347f20fd"
+    },
+    {
+      "pose_id": "1vso_597",
+      "raw_id": "1vso_597",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.4,
+      "vina_kcal_mol": -3.449,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_597.npy",
+      "coords_sha256": "733dcdb13154d4d8858527bc403df2aa47cea92f6f1fc9a95fc56811f4a9ef51"
+    },
+    {
+      "pose_id": "1vso_609",
+      "raw_id": "1vso_609",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.41,
+      "vina_kcal_mol": 0.74,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_609.npy",
+      "coords_sha256": "7de4f4be17fcbd8d31477523265abe9b17de2e254c6b28b8171d8a468130568b"
+    },
+    {
+      "pose_id": "1vso_617",
+      "raw_id": "1vso_617",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.58,
+      "vina_kcal_mol": -2.36,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_617.npy",
+      "coords_sha256": "6b5c261af538903a5466859613beb639f1600fb4edbae9a40b663720db36bdaa"
+    },
+    {
+      "pose_id": "1vso_618",
+      "raw_id": "1vso_618",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.8,
+      "vina_kcal_mol": 4.437,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_618.npy",
+      "coords_sha256": "55d9ac0eee99eba99b0ffa3726d5db5d243becde059e45c5cb918ef587540662"
+    },
+    {
+      "pose_id": "1vso_624",
+      "raw_id": "1vso_624",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.39,
+      "vina_kcal_mol": 2.703,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_624.npy",
+      "coords_sha256": "518cf4459cdaeec1a6c6a369ca3a42c622d3ce23a7e9c7604f128c635d7f048f"
+    },
+    {
+      "pose_id": "1vso_630",
+      "raw_id": "1vso_630",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.68,
+      "vina_kcal_mol": 5.366,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_630.npy",
+      "coords_sha256": "d2d9bdf76a55dac604b6c2b3c7957c7c094f5e40952b18e03b0b6e785942611a"
+    },
+    {
+      "pose_id": "1vso_631",
+      "raw_id": "1vso_631",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.59,
+      "vina_kcal_mol": 7.252,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_631.npy",
+      "coords_sha256": "6f3791958c9f5f9ed6ebac3db4cb948b6f61e526920f20b908b1a7e97300bdbd"
+    },
+    {
+      "pose_id": "1vso_636",
+      "raw_id": "1vso_636",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.06,
+      "vina_kcal_mol": 2.894,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_636.npy",
+      "coords_sha256": "e3ccd05c812cfafad56b5aa239c7c1ec463e7ec94e7ce99b2d01d3d45497295d"
+    },
+    {
+      "pose_id": "1vso_642",
+      "raw_id": "1vso_642",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.0,
+      "vina_kcal_mol": 1.831,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_642.npy",
+      "coords_sha256": "616a968706f658aa845d81f0b93765f5c89c4ff2f9438e14bd7ad90c687e291b"
+    },
+    {
+      "pose_id": "1vso_644",
+      "raw_id": "1vso_644",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.03,
+      "vina_kcal_mol": 4.132,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_644.npy",
+      "coords_sha256": "3b57a2166034eb23ac33933cf7fc63e3f41f0bdad45cb286c7653056b3c790b0"
+    },
+    {
+      "pose_id": "1vso_677",
+      "raw_id": "1vso_677",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.88,
+      "vina_kcal_mol": -1.43,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_677.npy",
+      "coords_sha256": "ebec42601e785c096a5ead3b128dd6c33e583867a9ff4b1670df2803f0365e9f"
+    },
+    {
+      "pose_id": "1vso_685",
+      "raw_id": "1vso_685",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.39,
+      "vina_kcal_mol": 1.545,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_685.npy",
+      "coords_sha256": "9823677807aeb71d6c0d0015dc487cafa43c17b1d25bc4181911b577f5d317cf"
+    },
+    {
+      "pose_id": "1vso_732",
+      "raw_id": "1vso_732",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.22,
+      "vina_kcal_mol": -3.855,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_732.npy",
+      "coords_sha256": "00006d8c2d8916a1291236e8da02d3c10636c704596379315e3f85ee29a6508f"
+    },
+    {
+      "pose_id": "1vso_74",
+      "raw_id": "1vso_74",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.67,
+      "vina_kcal_mol": -3.723,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_74.npy",
+      "coords_sha256": "e65c0b6f9d23943d14eac9e40fac6a884e4401a28619e7c629372219158d242c"
+    },
+    {
+      "pose_id": "1vso_753",
+      "raw_id": "1vso_753",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.59,
+      "vina_kcal_mol": -3.623,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_753.npy",
+      "coords_sha256": "ba50a12521236c1cc6ea73dce4d386e672ee3e29db8fb26c25323762659c3370"
+    },
+    {
+      "pose_id": "1vso_838",
+      "raw_id": "1vso_838",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.53,
+      "vina_kcal_mol": -4.284,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_838.npy",
+      "coords_sha256": "757c617201875a1b0539ace56b2df76170a883cfbec8d620d367b589a84ea52c"
+    },
+    {
+      "pose_id": "1vso_840",
+      "raw_id": "1vso_840",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.2,
+      "vina_kcal_mol": -2.08,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_840.npy",
+      "coords_sha256": "fe92468c64a339a53df043067fa26f1f69df9ec063b87ede1b31247a5fe5f30e"
+    },
+    {
+      "pose_id": "1vso_850",
+      "raw_id": "1vso_850",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.49,
+      "vina_kcal_mol": -4.174,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_850.npy",
+      "coords_sha256": "29e0700698884d86aa1e865b4e41c1366dbc1286c5624c87a754e1c8d5734ed9"
+    },
+    {
+      "pose_id": "1vso_910",
+      "raw_id": "1vso_910",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.76,
+      "vina_kcal_mol": -5.326,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_910.npy",
+      "coords_sha256": "2d977779fdeb78e17974a8f97b583a5edea45036805892a858339913c037232c"
+    },
+    {
+      "pose_id": "1vso_954",
+      "raw_id": "1vso_954",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.57,
+      "vina_kcal_mol": -4.998,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_954.npy",
+      "coords_sha256": "83fb199fbd3ba52b27aabfcd4a00c9aab504ffd4b1d362ca346f1fb63c24afd4"
+    },
+    {
+      "pose_id": "1vso_957",
+      "raw_id": "1vso_957",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.41,
+      "vina_kcal_mol": -4.667,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_957.npy",
+      "coords_sha256": "f3efe50b9b2d79246520a8d443122873e780c11ab3abf51d2a88f07cdef36da2"
+    },
+    {
+      "pose_id": "1vso_963",
+      "raw_id": "1vso_963",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.99,
+      "vina_kcal_mol": -4.409,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_963.npy",
+      "coords_sha256": "cbf75c590f50ae35ca1ed9951ad368805693bed6b14dc92002d126e05f74ebd0"
+    },
+    {
+      "pose_id": "1vso_978",
+      "raw_id": "1vso_978",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.35,
+      "vina_kcal_mol": -4.533,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_978.npy",
+      "coords_sha256": "da776a66c56c2131f2886d94e03682e13192d7123881e0f7ce418123ebd32f67"
+    },
+    {
+      "pose_id": "1vso_ligand",
+      "raw_id": "1vso_ligand",
+      "layer": "crystal",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.0,
+      "vina_kcal_mol": -5.666,
+      "coords_file": "/root/data-tmp/Project/downstream_pose/runs/20261019T054500Z_casf_dnnlig_eval_k10/shadow/poses/1vso/1vso_ligand.npy",
+      "coords_sha256": "5a9736b3571f200c90364a4e4ef0022d2fa5f4a69f284645753a6b4e8bb83bb3"
+    }
+  ],
+  "n_decoys": 71,
+  "n_crystal": 1
+}

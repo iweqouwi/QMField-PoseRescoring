@@ -1,0 +1,22 @@
+{
+ "created_utc": "2026-10-27",
+ "purpose": "E2 expanded external generalisation cohort (pre-label freeze)",
+ "source": "READY_FOR_GPU batches of the mined cohort intersected with the four-layer eligible scan list; no RMSD/quantum/score filter applied",
+ "cap_per_group": 3,
+ "groups": [
+  "receptor_40pct_cluster",
+  "bemis_murcko_scaffold",
+  "exact_ligand_identity"
+ ],
+ "n_ready_eligible": 1244,
+ "n_selected": 947,
+ "n_dropped": 297,
+ "dropped_reasons": {
+  "duplicate_ligand": 253,
+  "cluster_cap": 34,
+  "scaffold_cap": 10
+ },
+ "clusters": 806,
+ "scaffolds": 782,
+ "sha256_codes": "18ea1b8d801e2422cfbbffe4406063193987459554a06d5d9eb3326bff3f2133"
+}

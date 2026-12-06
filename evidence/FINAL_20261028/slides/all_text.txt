@@ -1,0 +1,637 @@
+论文扩展     ·    量子化学 × 分子对接
+
+
+
+
+用量子电子密度，挑出正确的对接位姿
+从 QM/MM 密度资源，到可部署的位姿重打分器
+
+
+2026-10-28 · 交付模型 VG2QI · 3,899 维 LightGBM 排序器
+
+
+
+
+  89.47%                                    69.14%                         +7.41 pp
+  CASF-2016 docking power L2                四层隔离泛化集 E2                     量子特征的可归因增益
+  255 / 285                                 280 / 405                      E2, p = 0.0004
+
+
+
+
+基于本组 QM/MM 电子密度资源与基准论文（目标期刊 Nature Communications ）的扩展；所有测试标签在预测锁定之后才读取。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                         01
+01 · 任务
+
+
+分子对接：在蛋白口袋里，找配体最合理的摆法
+
+01    采样
+                                          受体口袋（示意）
+      在口袋里生成大量可能的结合姿态：平移、旋转、可旋转键。
+
+
+
+
+02    打分
+      用打分函数给每个姿态一个分数，近似判断“这个姿态有多合理”。
+
+
+
+
+03    选择
+                                          20 个候选 → 选 1 个（ E2 口径）
+      取分数最高的姿态，作为预测的结合模式。
+                                          成功判据：与晶体配体的重原子 RMSD ≤ 2 Å ； CASF 用官方 decoy 全池。
+
+
+
+
+  本工作只做第三步的“重打分”（ rescoring ）：候选位姿已经给定，
+  坐标不改，只改它们的排序。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                        02
+01 · 任务
+
+
+难点常常不在“生成”，而在“排序”
+
+01    经验打分很快，但精度有限。
+      Vina 在公开基准 CASF-2016 上 Top-1 为 85.3% ，换到四层隔离的新靶点集 E2 只有 54.6% 。
+
+
+
+
+02    候选池里通常已经有正确答案。
+      真正的失败不是“没生成对”，而是把正确的那一个排在了后面；排序错一位，整例就失败。
+
+
+
+
+03    学习型打分器在“见过类似蛋白”时很强。
+      一旦遇到新口袋， 7 个公开 GNN 在 E2 上全部低于 Vina 本身（ 36.8–48.9% ）。
+
+
+
+
+  所以，一个重打分器只有在“ Vina 排错”的那些候选池上工作，才有实际价值。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                     03
+02 · 前作
+
+
+上一篇文章：先把 QM/MM 电子密度做成可计算的资源
+
+   数据资源                                                                密度代理模型
+
+
+   48,912                       个蛋白–配体几何； 15,699 个 PDB 结构              0.33–0.38%   密度 NMAE （ PDB 不相交测试，含 TIP3P 水）
+
+
+
+
+   57,081                       条电子结构方法记录；干态 + 显式 TIP3P 水              0.995        口袋表面静电势 Pearson r
+
+
+
+
+   8,169                        个 ωB97X-D4/def2-TZVP 匹配重算（ r2SCAN-3c   0.80–1.33%   密度梯度 NMAE ，足以支撑 NCI 分析
+                                为主）
+
+
+
+
+1,700 万 CPU 核时 · 多层级标签 · 近核 / 成键 / 弱接触 / 表面 / 低密度分区采样
+
+
+
+   但资源论文回答的是“密度准不准”，没有回答“密度能不能帮我们选对位姿”。 这正是本文要补的一环。
+
+
+
+来源： MISATO + PDBbind ；资源论文目标期刊 Nature Communications 。
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                  04
+03 · 方法总览
+
+
+我们的做法：把电子云变成每个位姿的“量子指纹”
+
+ 01                   02                   03                         04                   05
+
+ 复合物 +                QM/MM 分区             等变 NN                      量子                   位姿
+ 候选位姿                 与嵌入                  预测密度                       描述符                  排序器
+
+ 1 个受体， 20 个候选；       配体 + 近邻残基为 QM 区；     输出 ρ̂ (r) 与 ∇ ρ̂ (r) ；     ESP 互补 + NCI 三类积分；   与 Vina 、几何特征拼接；
+ 坐标固定（ E2 ）           其余环境为 MM 点电荷         替代昂贵的 QM/MM 计算             27 维原始量 → 108 维      训练时 20 个位姿内排序
+
+
+
+
+推理链路： NN 代理密度 → 量子描述符 → 排序；每一步都可缓存、可复用。
+
+
+
+
+            不改坐标                   推理时不做 QM 计算                      每例仍只选 1 个位姿
+
+
+
+
+  一句话：对每个候选位姿，算出它周围的电子云“长什么样、电荷怎么互补、三类非共价接触各有多强”，
+  再把这份量子指纹交给排序器，和 Vina 分、几何特征一起决定谁排第一。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                          05
+04 · 量子特征（ 1/2 ）
+
+
+特征一：静电势互补——正负电荷是否“咬合”
+
+                                                        直观理解
+   Φ(r) = Σᵢ qᵢ / |r − rᵢ| + ∫ ρ(r′) / |r − r′| d³r′
+                                                           同号电荷    互补性低
+   E_ESP = − Pearson[ Φ(lig), Φ(rec) ] ∈ [−1, +1]          相互排斥
+
+
+   Pearson = cov / (σ_lig·σ_rec) ，未加权；在口袋表面同一组探针点上计算。
+                                                           异号电荷    互补性高
+                                                           相互吸引
+Φ(lig)         配体静电势：原子电荷 + 离中心电荷位点（孤对电子、 σ 空穴等）。
+
+
+                                                           极性匹配    互补性高
+Φ(rec)         受体静电势： NN 预测密度 + MM 点电荷，在同样探针点上求和。
+                                                           氢键方向对
+
+
+
+负相关            两边起伏相反 → 正负电荷互相咬合；同号区域彼此排斥。
+                                                           疏水对疏水   另一种匹配
+                                                           水被排出
+不是能量           E_ESP 是无量纲相关系数，不是结合自由能，也不含熵。
+
+
+
+
+ESP = 静电势； E_ESP 在 300 个表面探针点上做未加权 Pearson 相关，正值表示互补。
+
+注：本文的“量子”指量子化学（ QM/MM 电子密度），不是量子计算。
+
+
+
+量子特征增强的位姿重打分 · 2026                                                        06
+04 · 量子特征（ 2/2 ）
+
+
+特征二：把非共价接触分成三类，分别“称重”
+
+  D = { 0.01 < w_A < 0.99 } ∩ { d_lig ≤ 4 Å } ∩ { d_pocket ≤ 4 Å } ∩ { ρ ≥ 3×10⁻⁵ a.u. }
+  只在“配体与口袋都足够近、且电子密度有意义”的界面支撑域内积分。
+
+
+
+           X_k = ∫_D m_k · ρ² dV                                V_k = ∫_D m_k dV                                       Q_k = X_k / V_k
+                 密度平方的加权积分                                            有效支撑体积                                             单位体积的平均密度
+
+
+
+
+     区域       典型相互作用                                   物理含义                                                        输出
+
+
+
+      A       氢键、卤键、 π–π 、盐桥                           吸引区：电子密度在片段间积累                                              X_A, V_A, Q_A
+
+
+     W        疏水接触、色散                                  范德华区：密度重叠弱而宽                                                X_W, V_W, Q_W
+
+
+      R       原子重叠、位阻                                  排斥区：密度在闭壳层间被挤压                                              X_R, V_R, Q_R
+
+
+
+   直观理解：不是数“有几个接触”，而是把接触处的电子云按性质分开称重——吸引区积了多少、范德华区有多宽、排斥区有多挤。
+
+
+
+NCI = 非共价相互作用；积分定义参考 NCIPLOT4 (JCTC 2020) 。 m_k 由密度、约化梯度 s 与 sign(λ₂)ρ 构造软掩码； sign(λ₂)ρ 为 NN 代理量，不声称是真实 Hessian 特征值。
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                                      07
+05 · 特征生成
+
+
+这些量怎么来：用等变神经网络替代昂贵的 QM/MM
+
+                                                   训练输入      QM 原子种类 / 坐标 + MM 点电荷
+       QM 原子 (Z, R)                MM 点电荷 (q, R)
+
+
+                                                   训练标签      r2SCAN-3c QM/MM 密度（干态 + TIP3P ）
+
+                      等变消息传递编码器
+                                                   损失函数      NMAE = mean|ρ̂ − ρ| / mean|ρ|
+
+
+
+                      探针点解码器 → ρ̂ (r)              推理输出      任意探针点的 ρ̂ (r) 与 ∇ ρ̂ (r)
+
+
+
+                                                   精度        0.33–0.38% NMAE ；表面 ESP r = 0.995
+                       自动微分 → ∇ ρ̂ (r)
+
+                                                   速度        67.6 万探针点 ≈ 1.1 s / 张 RTX 6000D
+上游代理模型 eqDeepDFT ：同一套原子坐标，换位姿 → 密度改变 → 描述符改变。
+
+
+
+                                                    关键： QM/MM 只在训练时算；推理只跑 NN 。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                              08
+06 · 排序模型
+
+
+排序器： 3,899 维输入，输出一个位姿分数
+
+    块        维数       内容                                score(x) = trees(x) − z(Vina)
+                                                        Δ-learning ：从 Vina 排序出发，只学残差。
+    V         5       Vina 分导出： z 、幅度、百分位、 σ
+
+
+    Q        108      量子： 27 维 × 4 种位姿内变换
+                                                    训练时每个复合物的 20 个候选为一个查询组，做 listwise 排序；标签是 RMSD
+                                                    ≤ 2 Å 的二值相关性；最后组内取 argmax 。
+   Ge        676      局部原子接触几何： 338 × 2
+
+
+    Gr      2,940     残基级接触谱： 1,470 × 2
+
+                                                    •   LightGBM lambdarank · 1000 棵树 · 3 个 seed 平均
+   Q×G       170      量子 × 几何交互：裁剪乘积
+
+                                                    •   训练 6,795 例 × 20 位姿 = 135,900 行
+   合计       3,899     每个候选位姿一行
+
+                                                    •   超参只在纯几何臂上搜索一次，量子臂完全继承
+
+
+
+
+  为什么不用大网络：监督只有 6,795 个排序任务；特征量纲差异大；消融要求“只换信息、不换学习器”；树模型（ GBDT ）逐字节可复现。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                   09
+07 · 指标
+
+
+只看一件事： Top-1 位姿选对了没有
+
+对每例的候选位姿打分，取分数最高的一个。                                          一例的 20 个候选位姿（ E2 示意）
+
+若它与晶体配体的重原子 RMSD （均方根偏差）≤ 2.0 Å ，记为成功。 E2 每例固定
+20 个候选； CASF 用官方 decoy 全池。
+
+                                                                                    成功区 ≤ 2 Å
+
+
+
+                                                               0            1   2          3    4   5   6
+           Top-1 = (1/N) · Σᵢ 1[ RMSD(poseᵢ*) ≤ 2.0 Å ]
+                                                               RMSD （ Å ）
+
+
+
+2 Å 是什么       约一个化学键的尺度；晶体结构本身有实验误差； CASF 沿用此阈值。              只有被选中的第一名计入成功或失败；第 2 名及以后怎么排，不影响这一例的分数。
+
+                                                              所以模型只需要“把对的顶上来”，不需要把每个位姿的 RMSD 都预测准。
+
+宏平均           先按受体簇算成功率再平均，避免大簇主导总体数字。
+
+
+
+置信区间          按受体簇做配对 bootstrap ， 20,000 次； p 值回答“差异是否只是抽样波
+              动”。
+
+
+
+
+  不报亲和力相关系数：本任务只问“选哪个姿态”，不问“结合多强”。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                         10
+08 · 泛化集
+
+
+自建 E2 ：四层隔离，专门拆掉“记忆捷径”
+
+从候选到可评测
+
+                                                                    层      隔离什么         判据                              参考
+ 947         已对接、已制备的候选
+
+
+                                                                    L1     语料           不在 PDBbind general / CASF       CASF-2016; PDBbind
+ 729         受体去同源（ 40% 簇）
+
+
+
+                                                                    L2     受体           与 8,102 例开发池无共享 40% 序列簇         MMseqs2 (2017)
+ 649         配体骨架去重（ Murcko ）
+
+
+
+ 605         配体去类似物（ ECFP4 < 0.40 ）                                 L3     骨架           与 3,570 个开发骨架全不同                Bemis & Murcko (1996)
+
+
+
+ 405         G1/G2 门控后可评测                                           L4     类似物          对 8,102 个开发配体 Tanimoto < 0.40   Rogers & Hahn (2010)
+
+
+
+405 例 = 358 个 40% 受体簇；其中 314 例从未在任何历史分析中曝光。                                             20/20 位姿有量子描述符；
+                                                                  G1/G2    可用性                                          本文协议
+                                                                                        至少 1 个位姿 ≤ 2 Å
+
+
+
+
+   目标：让模型无法靠“这是哪个蛋白、哪个配体”得分，只能靠“这个姿态本身好不好”。成员资格只看化学与身份，从不读取任何模型分数。
+
+
+
+设计参考： MoleculeNet 的 scaffold split （ 2018 ）； PoseBusters 的物理有效性检查（ 2024 ）。多样性： 365 个 Murcko 骨架（ 90% 唯一），最大受体簇仅 3 例。
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                                             11
+09 · 结果
+
+
+结果：公开基准并列第一梯队，分布外明显优于 GNN
+
+  89.47%                                               69.14%                                          68.15%
+  CASF-2016 L2                                         E2 四层隔离                                         E2 从未曝光
+  255 / 285 ；与 GNINA 无显著差异（ p = 0.86 ）                 280 / 405 ；比 Vina 高 14.57 pp （ p < 1e-4 ）       214 / 314 ；结论不依赖已看过的 91 例
+
+
+
+
+                                                                                                   对 7 个公开 GNN
+                                                                                                   +20.2 ~ +32.4 pp ，全部显著（ p < 1e-4 ）。
+                                                                                                   对 Vina
+                                                                                                   +14.57 pp （全量）； +15.92 pp （未曝光子集）。
+                                                                                                   对 GNINA
+                                                                                                   −6.67 pp （ p = 0.009 ）。如实报告，不主张超过专用的三
+                                                                                                   维打分器。
+
+
+
+
+配对 cluster bootstrap ， 20,000 次； CASF 以 58 个蛋白组分为单元， E2 以 358 个受体簇为单元。
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                                      12
+10 · 对比模型
+
+
+对比的都是谁：三类打分器，五个学习型模型 + Vina
+
+方法                          类型                              期刊（年）                                              E2      CASF
+
+
+本文 VG2QI                    量子特征 + GBDT 重打分                 本工作（ 2026 ）                                      69.14     89.47
+
+
+GNINA 1.3                   三维 CNN                          J. Cheminform. (2025)                             75.80    90.18
+
+
+GenScore （集成）               图神经网络                           Chem. Sci. (2023)                                 48.64    91.23
+
+
+RTMScore （集成）               图神经网络                           J. Med. Chem. (2022)                              48.89    89.82
+
+
+PIGNet                      物理先验 GNN                        Chem. Sci. (2022)                                 42.96    87.72
+
+
+PIGNet2 （集成）                物理先验 GNN                        Digital Discovery (2024)                          44.44    77.19
+
+
+AutoDock Vina               经验打分                            J. Comput. Chem. (2010)                           54.57    85.26
+
+覆盖： GNINA 405/405 ； GenScore 、 RTMScore 400/405 ； PIGNet 系列 364/405 （缺失来自官方口袋提取失败）。表中为各模型代表配置； 7 个 GNN = 四个模型的单体与集成。
+
+
+
+
+   读表要点：同一个模型， CASF 与 E2 的名次可以完全反转—— GenScore 从 91.23% 掉到 48.64% ，而 GNINA 只掉 14.4 pp 。这就是“分布外”的含义。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                            13
+10 · 对比模型
+
+
+为什么 GNN 在分布外会失手
+
+                                                                                                         三个原因
+
+                                                                                                         1    记住“谁”，而不是“怎么结合”。
+
+                                                                                                              训练集里同一蛋白家族、相似配体反复出现；网络可以靠身份特征得分。 E2
+                                                                                                              已把同源受体、相似骨架、相似配体全部移除。
+
+
+
+                                                                                                         2    只看局部，看不到全局。
+
+                                                                                                              消息传递的感受野有限；位姿好坏取决于整体形状互补、长程静电与去溶剂
+                                                                                                              化，这些不是局部化学环境能决定的。
+
+
+
+                                                                                                         3    训练目标错位。
+
+                                                                                                              多数模型学的是“晶体复合物的亲和力”，不是“ 20 个诱饵里选一个”；
+                                                                                                              诱饵分布与训练负例不同。
+
+
+
+
+   证据： 7 个 GNN 从 CASF 到 E2 掉了 33–45 pp ，全部低于 Vina ； GNINA 只掉 14 pp 。说明缺的是可迁移的物理信息，而不是网络容量。
+
+
+
+
+相关证据： PoseBusters, Chem. Sci. 2024 （对新颖序列泛化失败）； NextTopDocker, J. Med. Chem. 2026 （端到端 ML 对接的局限与混合重打分的优势）； Shen et al., WIREs Comput. Mol. Sci. 2020 。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                                                      14
+11 · 消融
+
+
+关键证据：增益来自量子信息，不是多了 108 列
+
+                                                                     只加量子
+                                                                                                   +7.41 pp
+                                                                     V → V+Q
+                                                                                                         p = 0.0004
+
+
+
+
+                                                                     几何之上再加
+                                                                                                   +3.70 pp
+                                                                     VG2 → VG2Q
+                                                                                                          p = 0.017
+
+
+
+                                                                     同容量对照
+                                                                                            +2.96 / +3.70 pp
+                                                                     shuffle / zero
+                                                                                                   p = 0.050 / 0.017
+
+
+
+
+                                                                   量子块占 2.9% 的列，却贡献 15.2% 的增益；打乱后回到 3.2% ，即随
+                                                                   机水平。
+E2 （ 405 例） Top-1 成功率；同一学习器、同一超参、同一划分。
+
+
+
+
+  shuffle / zero 是什么：保持列数、分布与树的容量不变，只把量子块在 20 个位姿间随机置换（ shuffle ）或置零（ zero ）。
+  若增益只是“多了几列”，这两个对照应至少持平；实测却低 2.96 / 3.70 pp 。
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                    15
+12 · 机制与结论
+
+
+量子特征补的，正是 Vina 漏掉的那部分信息
+
+机制证据                                                             三条结论
+
+分层。       Vina 排错的 171 例上，量子块带来 +6.43 pp （ p = 0.035 ）；          1    在四层隔离集上，量子特征提供 +7.41 pp 可归因增益；容量对照 +2.96 ~ +3.70
+          Vina 已排对的 234 例上只有 +0.43 pp （ p = 1.00 ）。                   pp 。
+
+
+
+                                                                 2    显著优于 Vina （ +14.57 pp ）与全部 7 个公开 GNN （ +20.2 ~ +32.4 pp ）。
+
+正交。       量子块与几何块的预测秩 median |Spearman| = 0.323 ，不是几何的线性复述。
+
+                                                                 3    公开基准与 GNINA 等价（ p = 0.86 ）；分布外仍落后 6.67 pp （ p = 0.009 ）。
+
+
+
+单描述符。     最强量子描述符 X_W@2 的 AUC = 0.752 ，高于 Vina 分（ 0.743 ）和最强几何
+                                                                 边界（必须一起读）
+          描述符（ 0.615 ）。
+                                                                 •   尚未超过专用 3D 打分器 GNINA 。
+
+
+                                                                 •   405 例以中性闭壳层配体为主（带电 2/405 ），不覆盖永久带电药物。
+
+
+ 量子特征不是几何的替代品，而是补上 Vina 在极性 / 接触判断上的盲区。                          •   91/405 例曾在历史分析中曝光； 314 例未曝光子集结论一致。
+
+
+                                                                 •   不预测结合自由能；只做位姿排序。
+
+
+  一句话：量子特征把重打分从“更差”拉回“可用”，并在 Vina 失效的地方提供增益。
+
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                                16
+REFERENCES
+
+
+参考文献
+
+[1] Su, M. et al. Comparative Assessment of Scoring Functions: The CASF-2016 Update. J. Chem. Inf.       [9] A Generalized Protein–Ligand Scoring Framework with Balanced Scoring, Docking, Ranking and
+Model. 2019, 59, 895–913.                                                                                Screening Powers (GenScore). Chem. Sci. 2023, 14, 8129–8146.
+
+[2] Liu, Z. et al. Forging the Basis for Developing Protein–Ligand Interaction Scoring Functions. Acc.   [10] Moon, S. et al. PIGNet: A Physics-Informed Deep Learning Model toward Generalized Drug–Target
+Chem. Res. 2017, 50, 302–309.                                                                            Interaction Predictions. Chem. Sci. 2022, 13, 3661–3673.
+
+[3] Bemis, G. W.; Murcko, M. A. The Properties of Known Drugs. 1. Molecular Frameworks. J. Med.          [11] Moon, S. et al. PIGNet2: A Versatile Deep Learning-Based Protein–Ligand Interaction Prediction
+Chem. 1996, 39, 2887–2893.                                                                               Model for Binding Affinity Scoring and Virtual Screening. Digital Discovery 2024. DOI:
+                                                                                                         10.1039/d3dd00149k.
+[4] Rogers, D.; Hahn, M. Extended-Connectivity Fingerprints. J. Chem. Inf. Model. 2010, 50, 742–754.
+                                                                                                         [12] Trott, O.; Olson, A. J. AutoDock Vina: Improving the Speed and Accuracy of Docking with a New
+[5] Steinegger, M.; Söding, J. MMseqs2 Enables Sensitive Protein Sequence Searching for the Analysis     Scoring Function, Efficient Optimization, and Multithreading. J. Comput. Chem. 2010, 31, 455–461.
+of Massive Data Sets. Nat. Biotechnol. 2017, 35, 1026–1028.
+                                                                                                         [13] Buttenschoen, M.; Morris, G. M.; Deane, C. M. PoseBusters: AI-Based Docking Methods Fail to
+[6] Wu, Z. et al. MoleculeNet: A Benchmark for Molecular Machine Learning. Chem. Sci. 2018, 9, 513–      Generate Physically Valid Poses or Generalise to Novel Sequences. Chem. Sci. 2024, 15, 3130–3139.
+530.
+                                                                                                         [14] NextTopDocker: A Large-Scale Docking-Power Benchmark Reveals Limitations of Current End-to-
+[7] McNutt, A. T. et al. GNINA 1.3: The Next Increment in Molecular Docking with Deep Learning. J.       End Machine-Learning Docking and the Strength of Hybrid Rescoring. J. Med. Chem. 2026. DOI:
+Cheminform. 2025. DOI: 10.1186/s13321-025-00973-x.                                                       10.1021/acs.jmedchem.6c01143.
+[8] Shen, C. et al. Boosting Protein–Ligand Binding Pose Prediction and Virtual Screening Based on       [15] Siebenmorgen, T. et al. MISATO: Machine Learning Dataset of Protein–Ligand Complexes for
+Residue–Atom Distance Likelihood Potential and Graph Transformer. J. Med. Chem. 2022. DOI:               Structure-Based Drug Discovery. Nat. Comput. Sci. 2024, 4, 367–378.
+10.1021/acs.jmedchem.2c00991.
+                                                                                                         [16] 本组 QM/MM 电子密度资源与基准论文 . 目标期刊 Nature Communications (2026).
+
+
+
+
+完整证据链、指标复算脚本与哈希清单见 FINAL_20261028/FINAL_REPORT_ZH.md 。
+
+
+量子特征增强的位姿重打分 · 2026                                                                                                                                                                                            17
+谢谢
+
+
+量子特征不是替代几何，而是补上 Vina 缺的那一块。
+在严格隔离的泛化集上可复现，且不由模型容量解释。
+
+
+
+
+89.47%                69.14%        +7.41 pp   7/7
+CASF-2016 L2          E2 （ 405 例）   量子增益       公开 GNN 全部领先
+
+
+
+
+Q & A · 2026-10-28
+
+
+
+
+量子特征增强的位姿重打分 · 2026                                          18
+

@@ -1,0 +1,148 @@
+{
+ "n": 405,
+ "clusters": 358,
+ "did_full": {
+  "(VQ_L3-VG_L3) - (VG2Q-VG2)": {
+   "quantum_gain_slim_pp": 4.69,
+   "quantum_gain_full_pp": 3.7,
+   "did_pp": 0.99,
+   "ci95": [
+    -2.73,
+    4.74
+   ],
+   "p": 0.69785
+  },
+  "(VQ_L2-VG_L2) - (VG2Q-VG2)": {
+   "quantum_gain_slim_pp": 4.2,
+   "quantum_gain_full_pp": 3.7,
+   "did_pp": 0.49,
+   "ci95": [
+    -2.96,
+    3.96
+   ],
+   "p": 0.88845
+  },
+  "(VQ_L1-VG_L1) - (VG2Q-VG2)": {
+   "quantum_gain_slim_pp": 2.22,
+   "quantum_gain_full_pp": 3.7,
+   "did_pp": -1.48,
+   "ci95": [
+    -4.25,
+    1.24
+   ],
+   "p": 0.3773
+  }
+ },
+ "did_unseen": {
+  "(VQ_L3-VG_L3) - (VG2Q-VG2)": {
+   "quantum_gain_slim_pp": 4.14,
+   "quantum_gain_full_pp": 3.18,
+   "did_pp": 0.96,
+   "ci95": [
+    -3.16,
+    5.08
+   ],
+   "p": 0.75995
+  },
+  "(VQ_L2-VG_L2) - (VG2Q-VG2)": {
+   "quantum_gain_slim_pp": 4.14,
+   "quantum_gain_full_pp": 3.18,
+   "did_pp": 0.96,
+   "ci95": [
+    -2.87,
+    4.78
+   ],
+   "p": 0.74085
+  },
+  "(VQ_L1-VG_L1) - (VG2Q-VG2)": {
+   "quantum_gain_slim_pp": 1.27,
+   "quantum_gain_full_pp": 3.18,
+   "did_pp": -1.91,
+   "ci95": [
+    -5.06,
+    1.24
+   ],
+   "p": 0.313
+  }
+ },
+ "unseen_n": 314,
+ "gain_share": {
+  "VG_L1": {
+   "V": 22.25,
+   "Ge": 62.16,
+   "Gr": 15.59,
+   "_dim": 891,
+   "_Q_share_cols": 0.0
+  },
+  "VQ_L1": {
+   "V": 21.14,
+   "Q": 20.66,
+   "Ge": 46.61,
+   "Gr": 11.59,
+   "_dim": 999,
+   "_Q_share_cols": 10.81
+  },
+  "VG_L2": {
+   "V": 25.91,
+   "Ge": 39.16,
+   "Gr": 34.94,
+   "_dim": 311,
+   "_Q_share_cols": 0.0
+  },
+  "VQ_L2": {
+   "V": 22.42,
+   "Q": 31.14,
+   "Ge": 25.15,
+   "Gr": 21.28,
+   "_dim": 419,
+   "_Q_share_cols": 25.78
+  },
+  "VG_L3": {
+   "V": 26.91,
+   "Ge": 48.83,
+   "Gr": 24.26,
+   "_dim": 143,
+   "_Q_share_cols": 0.0
+  },
+  "VQ_L3": {
+   "V": 23.31,
+   "Q": 34.99,
+   "Ge": 28.65,
+   "Gr": 13.06,
+   "_dim": 251,
+   "_Q_share_cols": 43.03
+  },
+  "VQ_L3_shuffle": {
+   "V": 25.28,
+   "Q": 17.61,
+   "Ge": 40.16,
+   "Gr": 16.95,
+   "_dim": 251,
+   "_Q_share_cols": 43.03
+  },
+  "VG2Q": {
+   "V": 20.22,
+   "Q": 15.2,
+   "Ge": 25.74,
+   "Gr": 38.84,
+   "_dim": 3729,
+   "_Q_share_cols": 2.9
+  },
+  "VG2QI": {
+   "V": 20.45,
+   "Q": 14.56,
+   "Ge": 24.25,
+   "Gr": 36.49,
+   "QxG": 4.26,
+   "_dim": 3899,
+   "_Q_share_cols": 2.77
+  },
+  "VG2": {
+   "V": 21.05,
+   "Ge": 32.34,
+   "Gr": 46.61,
+   "_dim": 3621,
+   "_Q_share_cols": 0.0
+  }
+ }
+}

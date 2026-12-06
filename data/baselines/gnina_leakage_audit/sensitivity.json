@@ -1,0 +1,532 @@
+{
+ "subsets": {
+  "all405": {
+   "n": 405,
+   "clusters": 358,
+   "metrics": {
+    "VQ_L3": {
+     "top1": 284,
+     "pct": 70.12,
+     "macro": 69.97
+    },
+    "Vina": {
+     "top1": 221,
+     "pct": 54.57,
+     "macro": 54.8
+    },
+    "GNINA": {
+     "top1": 307,
+     "pct": 75.8,
+     "macro": 76.3
+    }
+   },
+   "contrast_GNINA_minus_VQ_L3": {
+    "delta_pp": 5.68,
+    "ci95": [
+     0.75,
+     10.59
+    ],
+    "p": 0.02755
+   },
+   "contrast_VQ_L3_minus_Vina": {
+    "delta_pp": 15.56,
+    "ci95": [
+     11.08,
+     20.0
+    ],
+    "p": 0.0
+   }
+  },
+  "minus_L1": {
+   "n": 398,
+   "clusters": 352,
+   "metrics": {
+    "VQ_L3": {
+     "top1": 279,
+     "pct": 70.1,
+     "macro": 69.89
+    },
+    "Vina": {
+     "top1": 218,
+     "pct": 54.77,
+     "macro": 54.88
+    },
+    "GNINA": {
+     "top1": 300,
+     "pct": 75.38,
+     "macro": 75.9
+    }
+   },
+   "contrast_GNINA_minus_VQ_L3": {
+    "delta_pp": 5.28,
+    "ci95": [
+     0.5,
+     10.2
+    ],
+    "p": 0.0429
+   },
+   "contrast_VQ_L3_minus_Vina": {
+    "delta_pp": 15.33,
+    "ci95": [
+     10.79,
+     19.85
+    ],
+    "p": 0.0
+   }
+  },
+  "minus_L2": {
+   "n": 344,
+   "clusters": 307,
+   "metrics": {
+    "VQ_L3": {
+     "top1": 242,
+     "pct": 70.35,
+     "macro": 69.92
+    },
+    "Vina": {
+     "top1": 192,
+     "pct": 55.81,
+     "macro": 55.97
+    },
+    "GNINA": {
+     "top1": 265,
+     "pct": 77.03,
+     "macro": 76.98
+    }
+   },
+   "contrast_GNINA_minus_VQ_L3": {
+    "delta_pp": 6.69,
+    "ci95": [
+     1.45,
+     11.92
+    ],
+    "p": 0.01785
+   },
+   "contrast_VQ_L3_minus_Vina": {
+    "delta_pp": 14.53,
+    "ci95": [
+     9.68,
+     19.47
+    ],
+    "p": 0.0
+   }
+  },
+  "minus_L3": {
+   "n": 375,
+   "clusters": 332,
+   "metrics": {
+    "VQ_L3": {
+     "top1": 266,
+     "pct": 70.93,
+     "macro": 70.78
+    },
+    "Vina": {
+     "top1": 207,
+     "pct": 55.2,
+     "macro": 55.17
+    },
+    "GNINA": {
+     "top1": 282,
+     "pct": 75.2,
+     "macro": 75.8
+    }
+   },
+   "contrast_GNINA_minus_VQ_L3": {
+    "delta_pp": 4.27,
+    "ci95": [
+     -0.8,
+     9.31
+    ],
+    "p": 0.11685
+   },
+   "contrast_VQ_L3_minus_Vina": {
+    "delta_pp": 15.73,
+    "ci95": [
+     11.14,
+     20.31
+    ],
+    "p": 0.0
+   }
+  },
+  "minus_L4": {
+   "n": 332,
+   "clusters": 295,
+   "metrics": {
+    "VQ_L3": {
+     "top1": 237,
+     "pct": 71.39,
+     "macro": 71.19
+    },
+    "Vina": {
+     "top1": 184,
+     "pct": 55.42,
+     "macro": 55.14
+    },
+    "GNINA": {
+     "top1": 246,
+     "pct": 74.1,
+     "macro": 74.35
+    }
+   },
+   "contrast_GNINA_minus_VQ_L3": {
+    "delta_pp": 2.71,
+    "ci95": [
+     -2.44,
+     7.98
+    ],
+    "p": 0.37015
+   },
+   "contrast_VQ_L3_minus_Vina": {
+    "delta_pp": 15.96,
+    "ci95": [
+     11.11,
+     20.86
+    ],
+    "p": 0.0
+   }
+  },
+  "minus_any_layer": {
+   "n": 280,
+   "clusters": 252,
+   "metrics": {
+    "VQ_L3": {
+     "top1": 200,
+     "pct": 71.43,
+     "macro": 70.7
+    },
+    "Vina": {
+     "top1": 161,
+     "pct": 57.5,
+     "macro": 56.88
+    },
+    "GNINA": {
+     "top1": 214,
+     "pct": 76.43,
+     "macro": 75.99
+    }
+   },
+   "contrast_GNINA_minus_VQ_L3": {
+    "delta_pp": 5.0,
+    "ci95": [
+     -0.7,
+     10.69
+    ],
+    "p": 0.10825
+   },
+   "contrast_VQ_L3_minus_Vina": {
+    "delta_pp": 13.93,
+    "ci95": [
+     8.7,
+     19.1
+    ],
+    "p": 0.0
+   }
+  }
+ },
+ "L1_members": [
+  "v3_mine_4p8n_4p8n_lig",
+  "v3_mine_4p8y_4p8y_lig",
+  "v3_mine_5enq_5enq_lig",
+  "v3_mine_5fbk_5fbk_lig",
+  "v3_mine_5hi4_5hi4_lig",
+  "v3_mine_5iki_5iki_lig",
+  "v3_mine_5li8_5li8_lig"
+ ],
+ "L2_members": [
+  "v3_mine_5iki_5iki_lig",
+  "v3_mine_5y66_5y66_lig",
+  "v3_mine_6aky_6aky_lig",
+  "v3_mine_6cr2_6cr2_lig",
+  "v3_mine_6kof_6kof_lig",
+  "v3_mine_6o3i_6o3i_lig",
+  "v3_mine_6oey_6oey_lig",
+  "v3_mine_6pu7_6pu7_lig",
+  "v3_mine_6pyy_6pyy_lig",
+  "v3_mine_6qlv_6qlv_lig",
+  "v3_mine_6t97_6t97_lig",
+  "v3_mine_6v52_6v52_lig",
+  "v3_mine_6wpe_6wpe_lig",
+  "v3_mine_6x5y_6x5y_lig",
+  "v3_mine_7b1o_7b1o_lig",
+  "v3_mine_7b66_7b66_lig",
+  "v3_mine_7e0p_7e0p_lig",
+  "v3_mine_7e0q_7e0q_lig",
+  "v3_mine_7e0t_7e0t_lig",
+  "v3_mine_7e0u_7e0u_lig",
+  "v3_mine_7erc_7erc_lig",
+  "v3_mine_7m7d_7m7d_lig",
+  "v3_mine_7rrb_7rrb_lig",
+  "v3_mine_7rrc_7rrc_lig",
+  "v3_mine_7rrd_7rrd_lig",
+  "v3_mine_7slv_7slv_lig",
+  "v3_mine_7slx_7slx_lig",
+  "v3_mine_7sly_7sly_lig",
+  "v3_mine_7u9s_7u9s_lig",
+  "v3_mine_7u9u_7u9u_lig",
+  "v3_mine_7zv3_7zv3_lig",
+  "v3_mine_8dl4_8dl4_lig",
+  "v3_mine_8fur_8fur_lig",
+  "v3_mine_8i7l_8i7l_lig",
+  "v3_mine_8uk6_8uk6_lig",
+  "v3_mine_8vtq_8vtq_lig",
+  "v3_mine_8w1h_8w1h_lig",
+  "v3_mine_9at2_9at2_lig",
+  "v3_mine_9az8_9az8_lig",
+  "v3_mine_9b17_9b17_lig",
+  "v3_mine_9b1q_9b1q_lig",
+  "v3_mine_9c16_9c16_lig",
+  "v3_mine_9c17_9c17_lig",
+  "v3_mine_9dge_9dge_lig",
+  "v3_mine_9esc_9esc_lig",
+  "v3_mine_9esd_9esd_lig",
+  "v3_mine_9ese_9ese_lig",
+  "v3_mine_9f85_9f85_lig",
+  "v3_mine_9foz_9foz_lig",
+  "v3_mine_9ifj_9ifj_lig",
+  "v3_mine_9izl_9izl_lig",
+  "v3_mine_9ouc_9ouc_lig",
+  "v3_mine_9oug_9oug_lig",
+  "v3_mine_9s1w_9s1w_lig",
+  "v3_mine_9s1x_9s1x_lig",
+  "v3_mine_9vgo_9vgo_lig",
+  "v3_mine_9vgp_9vgp_lig",
+  "v3_mine_9vgq_9vgq_lig",
+  "v3_mine_9whz_9whz_lig",
+  "v3_mine_9wj7_9wj7_lig",
+  "v3_mine_9wje_9wje_lig"
+ ],
+ "L3_members": [
+  "v3_mine_4p8n_4p8n_lig",
+  "v3_mine_4p8y_4p8y_lig",
+  "v3_mine_5enq_5enq_lig",
+  "v3_mine_5fbk_5fbk_lig",
+  "v3_mine_5hi4_5hi4_lig",
+  "v3_mine_5iki_5iki_lig",
+  "v3_mine_5kzy_5kzy_lig",
+  "v3_mine_5li8_5li8_lig",
+  "v3_mine_6o3i_6o3i_lig",
+  "v3_mine_6qlv_6qlv_lig",
+  "v3_mine_6sq8_6sq8_lig",
+  "v3_mine_6te7_6te7_lig",
+  "v3_mine_7a9i_7a9i_lig",
+  "v3_mine_7b8t_7b8t_lig",
+  "v3_mine_7dli_7dli_lig",
+  "v3_mine_7nnr_7nnr_lig",
+  "v3_mine_7rgk_7rgk_lig",
+  "v3_mine_7uqo_7uqo_lig",
+  "v3_mine_7yi7_7yi7_lig",
+  "v3_mine_8ekt_8ekt_lig",
+  "v3_mine_8ive_8ive_lig",
+  "v3_mine_8ivs_8ivs_lig",
+  "v3_mine_8j7i_8j7i_lig",
+  "v3_mine_8p14_8p14_lig",
+  "v3_mine_9d04_9d04_lig",
+  "v3_mine_9esd_9esd_lig",
+  "v3_mine_9fet_9fet_lig",
+  "v3_mine_9mjv_9mjv_lig",
+  "v3_mine_9ooz_9ooz_lig",
+  "v3_mine_9uwr_9uwr_lig"
+ ],
+ "L4_members": [
+  "v3_mine_4p8n_4p8n_lig",
+  "v3_mine_4p8y_4p8y_lig",
+  "v3_mine_5enq_5enq_lig",
+  "v3_mine_5f5n_5f5n_lig",
+  "v3_mine_5fbk_5fbk_lig",
+  "v3_mine_5hi4_5hi4_lig",
+  "v3_mine_5iki_5iki_lig",
+  "v3_mine_5kzy_5kzy_lig",
+  "v3_mine_5li8_5li8_lig",
+  "v3_mine_6aky_6aky_lig",
+  "v3_mine_6cr2_6cr2_lig",
+  "v3_mine_6o3i_6o3i_lig",
+  "v3_mine_6o49_6o49_lig",
+  "v3_mine_6oey_6oey_lig",
+  "v3_mine_6ohp_6ohp_lig",
+  "v3_mine_6p78_6p78_lig",
+  "v3_mine_6qlv_6qlv_lig",
+  "v3_mine_6t01_6t01_lig",
+  "v3_mine_6te7_6te7_lig",
+  "v3_mine_6tet_6tet_lig",
+  "v3_mine_6wpe_6wpe_lig",
+  "v3_mine_6y6n_6y6n_lig",
+  "v3_mine_7b68_7b68_lig",
+  "v3_mine_7b6m_7b6m_lig",
+  "v3_mine_7b8t_7b8t_lig",
+  "v3_mine_7dli_7dli_lig",
+  "v3_mine_7ft5_7ft5_lig",
+  "v3_mine_7hqy_7hqy_lig",
+  "v3_mine_7m96_7m96_lig",
+  "v3_mine_7naa_7naa_lig",
+  "v3_mine_7nnr_7nnr_lig",
+  "v3_mine_7pol_7pol_lig",
+  "v3_mine_7prw_7prw_lig",
+  "v3_mine_7rgk_7rgk_lig",
+  "v3_mine_7rkr_7rkr_lig",
+  "v3_mine_7rkw_7rkw_lig",
+  "v3_mine_7u9s_7u9s_lig",
+  "v3_mine_7uqo_7uqo_lig",
+  "v3_mine_7xc4_7xc4_lig",
+  "v3_mine_7zgd_7zgd_lig",
+  "v3_mine_8d0e_8d0e_lig",
+  "v3_mine_8dl4_8dl4_lig",
+  "v3_mine_8egq_8egq_lig",
+  "v3_mine_8ekt_8ekt_lig",
+  "v3_mine_8eut_8eut_lig",
+  "v3_mine_8fur_8fur_lig",
+  "v3_mine_8ho5_8ho5_lig",
+  "v3_mine_8ive_8ive_lig",
+  "v3_mine_8ivh_8ivh_lig",
+  "v3_mine_8ivs_8ivs_lig",
+  "v3_mine_8j7i_8j7i_lig",
+  "v3_mine_8jyg_8jyg_lig",
+  "v3_mine_8p14_8p14_lig",
+  "v3_mine_8q1z_8q1z_lig",
+  "v3_mine_8rd1_8rd1_lig",
+  "v3_mine_8yi8_8yi8_lig",
+  "v3_mine_9esd_9esd_lig",
+  "v3_mine_9f4k_9f4k_lig",
+  "v3_mine_9fet_9fet_lig",
+  "v3_mine_9gjr_9gjr_lig",
+  "v3_mine_9hh8_9hh8_lig",
+  "v3_mine_9hha_9hha_lig",
+  "v3_mine_9hhd_9hhd_lig",
+  "v3_mine_9ooz_9ooz_lig",
+  "v3_mine_9psr_9psr_lig",
+  "v3_mine_9t9g_9t9g_lig",
+  "v3_mine_9ufi_9ufi_lig",
+  "v3_mine_9uwr_9uwr_lig",
+  "v3_mine_9vfd_9vfd_lig",
+  "v3_mine_9vgo_9vgo_lig",
+  "v3_mine_9vgp_9vgp_lig",
+  "v3_mine_9vgq_9vgq_lig",
+  "v3_mine_9xhp_9xhp_lig"
+ ],
+ "any_layer_members": [
+  "v3_mine_4p8n_4p8n_lig",
+  "v3_mine_4p8y_4p8y_lig",
+  "v3_mine_5enq_5enq_lig",
+  "v3_mine_5f5n_5f5n_lig",
+  "v3_mine_5fbk_5fbk_lig",
+  "v3_mine_5hi4_5hi4_lig",
+  "v3_mine_5iki_5iki_lig",
+  "v3_mine_5kzy_5kzy_lig",
+  "v3_mine_5li8_5li8_lig",
+  "v3_mine_5y66_5y66_lig",
+  "v3_mine_6aky_6aky_lig",
+  "v3_mine_6cr2_6cr2_lig",
+  "v3_mine_6kof_6kof_lig",
+  "v3_mine_6o3i_6o3i_lig",
+  "v3_mine_6o49_6o49_lig",
+  "v3_mine_6oey_6oey_lig",
+  "v3_mine_6ohp_6ohp_lig",
+  "v3_mine_6p78_6p78_lig",
+  "v3_mine_6pu7_6pu7_lig",
+  "v3_mine_6pyy_6pyy_lig",
+  "v3_mine_6qlv_6qlv_lig",
+  "v3_mine_6sq8_6sq8_lig",
+  "v3_mine_6t01_6t01_lig",
+  "v3_mine_6t97_6t97_lig",
+  "v3_mine_6te7_6te7_lig",
+  "v3_mine_6tet_6tet_lig",
+  "v3_mine_6v52_6v52_lig",
+  "v3_mine_6wpe_6wpe_lig",
+  "v3_mine_6x5y_6x5y_lig",
+  "v3_mine_6y6n_6y6n_lig",
+  "v3_mine_7a9i_7a9i_lig",
+  "v3_mine_7b1o_7b1o_lig",
+  "v3_mine_7b66_7b66_lig",
+  "v3_mine_7b68_7b68_lig",
+  "v3_mine_7b6m_7b6m_lig",
+  "v3_mine_7b8t_7b8t_lig",
+  "v3_mine_7dli_7dli_lig",
+  "v3_mine_7e0p_7e0p_lig",
+  "v3_mine_7e0q_7e0q_lig",
+  "v3_mine_7e0t_7e0t_lig",
+  "v3_mine_7e0u_7e0u_lig",
+  "v3_mine_7erc_7erc_lig",
+  "v3_mine_7ft5_7ft5_lig",
+  "v3_mine_7hqy_7hqy_lig",
+  "v3_mine_7m7d_7m7d_lig",
+  "v3_mine_7m96_7m96_lig",
+  "v3_mine_7naa_7naa_lig",
+  "v3_mine_7nnr_7nnr_lig",
+  "v3_mine_7pol_7pol_lig",
+  "v3_mine_7prw_7prw_lig",
+  "v3_mine_7rgk_7rgk_lig",
+  "v3_mine_7rkr_7rkr_lig",
+  "v3_mine_7rkw_7rkw_lig",
+  "v3_mine_7rrb_7rrb_lig",
+  "v3_mine_7rrc_7rrc_lig",
+  "v3_mine_7rrd_7rrd_lig",
+  "v3_mine_7slv_7slv_lig",
+  "v3_mine_7slx_7slx_lig",
+  "v3_mine_7sly_7sly_lig",
+  "v3_mine_7u9s_7u9s_lig",
+  "v3_mine_7u9u_7u9u_lig",
+  "v3_mine_7uqo_7uqo_lig",
+  "v3_mine_7xc4_7xc4_lig",
+  "v3_mine_7yi7_7yi7_lig",
+  "v3_mine_7zgd_7zgd_lig",
+  "v3_mine_7zv3_7zv3_lig",
+  "v3_mine_8d0e_8d0e_lig",
+  "v3_mine_8dl4_8dl4_lig",
+  "v3_mine_8egq_8egq_lig",
+  "v3_mine_8ekt_8ekt_lig",
+  "v3_mine_8eut_8eut_lig",
+  "v3_mine_8fur_8fur_lig",
+  "v3_mine_8ho5_8ho5_lig",
+  "v3_mine_8i7l_8i7l_lig",
+  "v3_mine_8ive_8ive_lig",
+  "v3_mine_8ivh_8ivh_lig",
+  "v3_mine_8ivs_8ivs_lig",
+  "v3_mine_8j7i_8j7i_lig",
+  "v3_mine_8jyg_8jyg_lig",
+  "v3_mine_8p14_8p14_lig",
+  "v3_mine_8q1z_8q1z_lig",
+  "v3_mine_8rd1_8rd1_lig",
+  "v3_mine_8uk6_8uk6_lig",
+  "v3_mine_8vtq_8vtq_lig",
+  "v3_mine_8w1h_8w1h_lig",
+  "v3_mine_8yi8_8yi8_lig",
+  "v3_mine_9at2_9at2_lig",
+  "v3_mine_9az8_9az8_lig",
+  "v3_mine_9b17_9b17_lig",
+  "v3_mine_9b1q_9b1q_lig",
+  "v3_mine_9c16_9c16_lig",
+  "v3_mine_9c17_9c17_lig",
+  "v3_mine_9d04_9d04_lig",
+  "v3_mine_9dge_9dge_lig",
+  "v3_mine_9esc_9esc_lig",
+  "v3_mine_9esd_9esd_lig",
+  "v3_mine_9ese_9ese_lig",
+  "v3_mine_9f4k_9f4k_lig",
+  "v3_mine_9f85_9f85_lig",
+  "v3_mine_9fet_9fet_lig",
+  "v3_mine_9foz_9foz_lig",
+  "v3_mine_9gjr_9gjr_lig",
+  "v3_mine_9hh8_9hh8_lig",
+  "v3_mine_9hha_9hha_lig",
+  "v3_mine_9hhd_9hhd_lig",
+  "v3_mine_9ifj_9ifj_lig",
+  "v3_mine_9izl_9izl_lig",
+  "v3_mine_9mjv_9mjv_lig",
+  "v3_mine_9ooz_9ooz_lig",
+  "v3_mine_9ouc_9ouc_lig",
+  "v3_mine_9oug_9oug_lig",
+  "v3_mine_9psr_9psr_lig",
+  "v3_mine_9s1w_9s1w_lig",
+  "v3_mine_9s1x_9s1x_lig",
+  "v3_mine_9t9g_9t9g_lig",
+  "v3_mine_9ufi_9ufi_lig",
+  "v3_mine_9uwr_9uwr_lig",
+  "v3_mine_9vfd_9vfd_lig",
+  "v3_mine_9vgo_9vgo_lig",
+  "v3_mine_9vgp_9vgp_lig",
+  "v3_mine_9vgq_9vgq_lig",
+  "v3_mine_9whz_9whz_lig",
+  "v3_mine_9wj7_9wj7_lig",
+  "v3_mine_9wje_9wje_lig",
+  "v3_mine_9xhp_9xhp_lig"
+ ]
+}

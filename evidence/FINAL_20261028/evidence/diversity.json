@@ -1,0 +1,529 @@
+{
+ "created_utc": "2026-10-27",
+ "purpose": "ligand and pocket coverage of the frozen E2 cohort vs the 585 round",
+ "e2": {
+  "label": "E2 (four-layer isolated)",
+  "n": 405,
+  "heavy_atoms": {
+   "mean": 27.496,
+   "sd": 7.715,
+   "p05": 16.0,
+   "median": 27.0,
+   "p95": 41.0
+  },
+  "mw": {
+   "mean": 389.338,
+   "sd": 109.346,
+   "p05": 226.522,
+   "median": 378.33,
+   "p95": 570.072
+  },
+  "clogp": {
+   "mean": 3.079,
+   "sd": 2.048,
+   "p05": 0.195,
+   "median": 3.204,
+   "p95": 5.935
+  },
+  "tpsa": {
+   "mean": 85.063,
+   "sd": 43.839,
+   "p05": 32.004,
+   "median": 75.8,
+   "p95": 164.35
+  },
+  "rotatable": {
+   "mean": 4.501,
+   "sd": 2.818,
+   "p05": 1.0,
+   "median": 4.0,
+   "p95": 9.0
+  },
+  "rings": {
+   "mean": 3.625,
+   "sd": 1.189,
+   "p05": 2.0,
+   "median": 4.0,
+   "p95": 5.0
+  },
+  "arom_rings": {
+   "mean": 2.321,
+   "sd": 1.23,
+   "p05": 0.0,
+   "median": 2.0,
+   "p95": 4.0
+  },
+  "hbd": {
+   "mean": 2.002,
+   "sd": 1.756,
+   "p05": 0.0,
+   "median": 2.0,
+   "p95": 5.0
+  },
+  "hba": {
+   "mean": 4.79,
+   "sd": 2.457,
+   "p05": 2.0,
+   "median": 4.0,
+   "p95": 10.0
+  },
+  "frac_N": {
+   "mean": 0.118,
+   "sd": 0.07,
+   "p05": 0.0,
+   "median": 0.111,
+   "p95": 0.25
+  },
+  "frac_O": {
+   "mean": 0.108,
+   "sd": 0.071,
+   "p05": 0.0,
+   "median": 0.097,
+   "p95": 0.241
+  },
+  "frac_S": {
+   "mean": 0.012,
+   "sd": 0.024,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.064
+  },
+  "frac_halogen": {
+   "mean": 0.029,
+   "sd": 0.045,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.133
+  },
+  "frac_P": {
+   "mean": 0.0,
+   "sd": 0.002,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.0
+  },
+  "pocket_residues": {
+   "mean": 55.694,
+   "sd": 13.467,
+   "p05": 32.0,
+   "median": 56.0,
+   "p95": 77.0
+  },
+  "frac_aromatic": {
+   "mean": 0.177,
+   "sd": 0.068,
+   "p05": 0.071,
+   "median": 0.173,
+   "p95": 0.296
+  },
+  "frac_charged": {
+   "mean": 0.194,
+   "sd": 0.077,
+   "p05": 0.082,
+   "median": 0.185,
+   "p95": 0.324
+  },
+  "frac_polar": {
+   "mean": 0.264,
+   "sd": 0.076,
+   "p05": 0.15,
+   "median": 0.259,
+   "p95": 0.397
+  },
+  "scaffolds": 365,
+  "charged_molecules": 2,
+  "with_phosphorus": 2,
+  "with_halogen": 159
+ },
+ "e2_unseen": {
+  "label": "E2 never-seen subset",
+  "n": 314,
+  "heavy_atoms": {
+   "mean": 27.369,
+   "sd": 7.628,
+   "p05": 16.0,
+   "median": 27.0,
+   "p95": 40.35
+  },
+  "mw": {
+   "mean": 388.597,
+   "sd": 108.133,
+   "p05": 227.179,
+   "median": 377.915,
+   "p95": 568.771
+  },
+  "clogp": {
+   "mean": 3.024,
+   "sd": 2.039,
+   "p05": 0.22,
+   "median": 3.197,
+   "p95": 5.9
+  },
+  "tpsa": {
+   "mean": 85.445,
+   "sd": 43.829,
+   "p05": 32.193,
+   "median": 75.38,
+   "p95": 162.797
+  },
+  "rotatable": {
+   "mean": 4.583,
+   "sd": 2.764,
+   "p05": 1.0,
+   "median": 4.0,
+   "p95": 10.0
+  },
+  "rings": {
+   "mean": 3.58,
+   "sd": 1.165,
+   "p05": 2.0,
+   "median": 3.0,
+   "p95": 5.0
+  },
+  "arom_rings": {
+   "mean": 2.334,
+   "sd": 1.254,
+   "p05": 0.0,
+   "median": 2.0,
+   "p95": 4.0
+  },
+  "hbd": {
+   "mean": 2.038,
+   "sd": 1.746,
+   "p05": 0.0,
+   "median": 2.0,
+   "p95": 5.0
+  },
+  "hba": {
+   "mean": 4.793,
+   "sd": 2.436,
+   "p05": 2.0,
+   "median": 4.0,
+   "p95": 10.0
+  },
+  "frac_N": {
+   "mean": 0.123,
+   "sd": 0.067,
+   "p05": 0.0,
+   "median": 0.118,
+   "p95": 0.25
+  },
+  "frac_O": {
+   "mean": 0.106,
+   "sd": 0.071,
+   "p05": 0.0,
+   "median": 0.094,
+   "p95": 0.24
+  },
+  "frac_S": {
+   "mean": 0.013,
+   "sd": 0.024,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.065
+  },
+  "frac_halogen": {
+   "mean": 0.031,
+   "sd": 0.046,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.14
+  },
+  "frac_P": {
+   "mean": 0.0,
+   "sd": 0.003,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.0
+  },
+  "pocket_residues": {
+   "mean": 55.296,
+   "sd": 13.455,
+   "p05": 31.0,
+   "median": 56.0,
+   "p95": 77.0
+  },
+  "frac_aromatic": {
+   "mean": 0.178,
+   "sd": 0.068,
+   "p05": 0.073,
+   "median": 0.174,
+   "p95": 0.295
+  },
+  "frac_charged": {
+   "mean": 0.19,
+   "sd": 0.076,
+   "p05": 0.082,
+   "median": 0.18,
+   "p95": 0.325
+  },
+  "frac_polar": {
+   "mean": 0.265,
+   "sd": 0.077,
+   "p05": 0.141,
+   "median": 0.26,
+   "p95": 0.403
+  },
+  "scaffolds": 283,
+  "charged_molecules": 1,
+  "with_phosphorus": 2,
+  "with_halogen": 132
+ },
+ "round585": {
+  "label": "585 round",
+  "n": 8687,
+  "heavy_atoms": {
+   "mean": 26.193,
+   "sd": 12.628,
+   "p05": 12.0,
+   "median": 24.0,
+   "p95": 45.0
+  },
+  "mw": {
+   "mean": 379.244,
+   "sd": 181.567,
+   "p05": 167.06,
+   "median": 354.21,
+   "p95": 658.62
+  },
+  "clogp": {
+   "mean": 0.824,
+   "sd": 3.57,
+   "p05": -5.282,
+   "median": 1.587,
+   "p95": 5.51
+  },
+  "tpsa": {
+   "mean": 120.143,
+   "sd": 84.681,
+   "p05": 34.143,
+   "median": 99.0,
+   "p95": 278.8
+  },
+  "rotatable": {
+   "mean": 5.665,
+   "sd": 4.615,
+   "p05": 1.0,
+   "median": 5.0,
+   "p95": 14.0
+  },
+  "rings": {
+   "mean": 2.984,
+   "sd": 5.482,
+   "p05": 0.0,
+   "median": 3.0,
+   "p95": 5.0
+  },
+  "arom_rings": {
+   "mean": 1.853,
+   "sd": 1.411,
+   "p05": 0.0,
+   "median": 2.0,
+   "p95": 4.0
+  },
+  "hbd": {
+   "mean": 3.144,
+   "sd": 2.866,
+   "p05": 0.0,
+   "median": 2.0,
+   "p95": 8.0
+  },
+  "hba": {
+   "mean": 5.799,
+   "sd": 4.02,
+   "p05": 1.0,
+   "median": 5.0,
+   "p95": 13.0
+  },
+  "frac_N": {
+   "mean": 0.118,
+   "sd": 0.084,
+   "p05": 0.0,
+   "median": 0.115,
+   "p95": 0.263
+  },
+  "frac_O": {
+   "mean": 0.183,
+   "sd": 0.14,
+   "p05": 0.0,
+   "median": 0.143,
+   "p95": 0.462
+  },
+  "frac_S": {
+   "mean": 0.01,
+   "sd": 0.022,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.061
+  },
+  "frac_halogen": {
+   "mean": 0.019,
+   "sd": 0.045,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.103
+  },
+  "frac_P": {
+   "mean": 0.008,
+   "sd": 0.022,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.059
+  },
+  "pocket_residues": {
+   "mean": 54.16,
+   "sd": 13.499,
+   "p05": 30.95,
+   "median": 54.0,
+   "p95": 76.0
+  },
+  "frac_aromatic": {
+   "mean": 0.162,
+   "sd": 0.07,
+   "p05": 0.056,
+   "median": 0.16,
+   "p95": 0.291
+  },
+  "frac_charged": {
+   "mean": 0.225,
+   "sd": 0.074,
+   "p05": 0.111,
+   "median": 0.223,
+   "p95": 0.353
+  },
+  "frac_polar": {
+   "mean": 0.257,
+   "sd": 0.078,
+   "p05": 0.145,
+   "median": 0.256,
+   "p95": 0.396
+  },
+  "scaffolds": 3894,
+  "charged_molecules": 2866,
+  "with_phosphorus": 1205,
+  "with_halogen": 2168
+ },
+ "development_pool": {
+  "label": "development pool (train+val, ligands only)",
+  "n": 8102,
+  "heavy_atoms": {
+   "mean": 26.182,
+   "sd": 12.859,
+   "p05": 12.0,
+   "median": 24.0,
+   "p95": 45.0
+  },
+  "mw": {
+   "mean": 379.638,
+   "sd": 185.152,
+   "p05": 165.19,
+   "median": 353.4,
+   "p95": 661.832
+  },
+  "clogp": {
+   "mean": 0.698,
+   "sd": 3.6,
+   "p05": -5.397,
+   "median": 1.477,
+   "p95": 5.443
+  },
+  "tpsa": {
+   "mean": 121.724,
+   "sd": 86.413,
+   "p05": 34.452,
+   "median": 99.38,
+   "p95": 284.894
+  },
+  "rotatable": {
+   "mean": 5.666,
+   "sd": 4.678,
+   "p05": 1.0,
+   "median": 5.0,
+   "p95": 14.0
+  },
+  "rings": {
+   "mean": 2.992,
+   "sd": 5.662,
+   "p05": 0.0,
+   "median": 3.0,
+   "p95": 5.0
+  },
+  "arom_rings": {
+   "mean": 1.863,
+   "sd": 1.415,
+   "p05": 0.0,
+   "median": 2.0,
+   "p95": 4.0
+  },
+  "hbd": {
+   "mean": 3.188,
+   "sd": 2.908,
+   "p05": 0.0,
+   "median": 2.0,
+   "p95": 8.0
+  },
+  "hba": {
+   "mean": 5.843,
+   "sd": 4.111,
+   "p05": 1.0,
+   "median": 5.0,
+   "p95": 14.0
+  },
+  "frac_N": {
+   "mean": 0.119,
+   "sd": 0.085,
+   "p05": 0.0,
+   "median": 0.118,
+   "p95": 0.265
+  },
+  "frac_O": {
+   "mean": 0.185,
+   "sd": 0.142,
+   "p05": 0.0,
+   "median": 0.143,
+   "p95": 0.467
+  },
+  "frac_S": {
+   "mean": 0.01,
+   "sd": 0.022,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.061
+  },
+  "frac_halogen": {
+   "mean": 0.019,
+   "sd": 0.045,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.103
+  },
+  "frac_P": {
+   "mean": 0.008,
+   "sd": 0.023,
+   "p05": 0.0,
+   "median": 0.0,
+   "p95": 0.061
+  },
+  "scaffolds": 3569,
+  "charged_molecules": 2865,
+  "with_phosphorus": 1154,
+  "with_halogen": 2030
+ },
+ "balance": {
+  "e2": {
+   "n": 405,
+   "clusters": 358,
+   "largest": 3,
+   "largest_share": 0.0074,
+   "kish_neff": 317.26
+  },
+  "round585": {
+   "n": 8687,
+   "clusters": 2072,
+   "largest": 116,
+   "largest_share": 0.0134,
+   "kish_neff": 400.59
+  }
+ },
+ "labels_used": false
+}

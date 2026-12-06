@@ -1,0 +1,381 @@
+{
+ "created_utc": "2026-10-30T16:28:37.343889+00:00",
+ "model": "VG2QI",
+ "secondary_model": "VQ_L3",
+ "benchmarks": {
+  "casf2016_l2": 285,
+  "e2_isolated": 405,
+  "e2_unseen": 314
+ },
+ "report": "FINAL_REPORT_ZH.md",
+ "scope": "本清单覆盖归档目录内当前存在的全部文件（报告、论文模块、证据、幻灯片、来源脚本），不含 MANIFEST 自身与 __pycache__。",
+ "counts": {
+  "files": 45,
+  "bytes": 9007457,
+  "by_category": {
+   "evidence": 21,
+   "provenance": 7,
+   "report": 4,
+   "slides": 13
+  }
+ },
+ "files": [
+  {
+   "file": "FINAL_REPORT_ZH.md",
+   "category": "report",
+   "sha256": "6963086c1caa7137c90a262e57e63b5cb648b59a049acd2f5d73b6221b94eea4",
+   "bytes": 43196,
+   "proves": "技术归档（怎么做的、怎么验的）——所有表格的唯一来源"
+  },
+  {
+   "file": "PAPER_MODULE_ZH.md",
+   "category": "report",
+   "sha256": "8837870f55bf1926fd7baeaa27a57b55c9ccb0017b3de9595cad16b5fda20d8c",
+   "bytes": 26265,
+   "proves": "论文模块：正文 1 表 + 补充材料 2 表与配套文字"
+  },
+  {
+   "file": "PAPER_ZH.md",
+   "category": "report",
+   "sha256": "54cea2378d59acd93b9946f864dfd674160f076f5501e7886c83da5ea79b58ff",
+   "bytes": 23223,
+   "proves": "论文正文素材"
+  },
+  {
+   "file": "README.md",
+   "category": "report",
+   "sha256": "c42fb31e2a1406a8c6b61bba464cf73824fdf644a4121ac5e696c4da0e831e23",
+   "bytes": 9852,
+   "proves": "归档说明与复核步骤"
+  },
+  {
+   "file": "RECLAIMED.json",
+   "category": "provenance",
+   "sha256": "d637451783c8ad1adf9ee0555537113672a221fcf07a6140262695eb2bbc9eef",
+   "bytes": 2448,
+   "proves": "第一轮清理释放记录"
+  },
+  {
+   "file": "RECLAIMED_PASS2.json",
+   "category": "provenance",
+   "sha256": "21210a713358210ab4580eb3f3ce7e830b59d3e47be99586db466ebc65d1b23d",
+   "bytes": 765,
+   "proves": "第二轮清理释放记录"
+  },
+  {
+   "file": "build_archive.py",
+   "category": "provenance",
+   "sha256": "eb29be1a8307013f9d3011b3dd5dd3c19c27230641d0eee2666e469e66434431",
+   "bytes": 4741,
+   "proves": "归档填充脚本（从 expansion 复制证据并记录来源）"
+  },
+  {
+   "file": "build_manifest.py",
+   "category": "provenance",
+   "sha256": "6ba7fbd69e7ed3687c12f9aa60f887d88a353d08b44a8c2d0cae6fc1fa8de0c7",
+   "bytes": 12371,
+   "proves": "本脚本：对当前实际文件重建 SHA"
+  },
+  {
+   "file": "cleanup_superseded.py",
+   "category": "provenance",
+   "sha256": "338bc1a93496a04e3b22845b5b5d921c148b964866b59cdd9dc96c9e697bfc5e",
+   "bytes": 3682,
+   "proves": "作废状态文档的清理脚本"
+  },
+  {
+   "file": "evidence/casf_baselines.json",
+   "category": "evidence",
+   "sha256": "76cca1bda713e1203b81486d38c91d0a3b40b5c967fd116f7410fd11e94d7498",
+   "bytes": 4249,
+   "proves": "CASF 与 20 个方法的配对检验",
+   "source": "expansion_20261027/stats/casf_baselines.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/casf_rerun_baselines.json",
+   "category": "evidence",
+   "sha256": "8069b78805cf5974be0b1c7f4ae56b9ec22625c225c7a6d7a4c03a8c40a6be7b",
+   "bytes": 4753,
+   "proves": "",
+   "source": "expansion_20261027/eval_casf/baselines.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/diversity.json",
+   "category": "evidence",
+   "sha256": "3df8331bca6ad81679dd82d4b5afd108a6699f5347c9cd9cb4d3329642f630c3",
+   "bytes": 8201,
+   "proves": "配体与口袋覆盖面审计",
+   "source": "expansion_20261027/diversity/diversity.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/e2_cohort_lock.json",
+   "category": "evidence",
+   "sha256": "ce4ba4070006962e5b0e5cbc663688d227e1217a75eabf2b378a3bbef35bf778",
+   "bytes": 31081,
+   "proves": "G1/G2 门控与成员锁：405 主分母 / 314 未曝光",
+   "source": "expansion_20261027/e2_cohort_lock.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/e2_isolation.json",
+   "category": "evidence",
+   "sha256": "722cc5cc5cdadf9b653e480e2ce9603cc2a1fe6494d273ccae252b9c5d8e9675",
+   "bytes": 18337,
+   "proves": "四层隔离证书：947 候选 → 605 例，逐层判据",
+   "source": "expansion_20261027/e2_isolation.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_casf_metrics.json",
+   "category": "evidence",
+   "sha256": "8f05ac7172fd38973c9f532dc9de854f7d3e1c38586d6f660757454ae036da8f",
+   "bytes": 7961,
+   "proves": "CASF-2016 L2 全部指标与内部对比",
+   "source": "expansion_20261027/eval_casf/metrics.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_casf_prediction_lock.json",
+   "category": "evidence",
+   "sha256": "b7fc6527c44a1c3af3728f9cf1d92c20ac156e40377e2e566c9f31633a77e8a1",
+   "bytes": 6807,
+   "proves": "CASF 预测锁",
+   "source": "expansion_20261027/eval_casf/prediction_lock.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_casf_predictions.json",
+   "category": "evidence",
+   "sha256": "acd512c66a9f63403c28f99670007b337184769e437648eadd6fff50b3128eff",
+   "bytes": 2075889,
+   "proves": "",
+   "source": "expansion_20261027/eval_casf/predictions.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_casf_slim_metrics.json",
+   "category": "evidence",
+   "sha256": "e2fba7742be2c156c3887d37af6d1f855cc9727a1e084e9a35eb01c5a69dc274",
+   "bytes": 1752,
+   "proves": "VQ_L3（251 维）在 CASF L2 285 靶点上的指标与配对检验",
+   "source": "expansion_20261027/eval_casf_slim/metrics.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_casf_slim_predictions.json",
+   "category": "evidence",
+   "sha256": "dd2d6a8b63c43e780176072eb89c26093546c200a262c8606eb84d2315c30da8",
+   "bytes": 303078,
+   "proves": "VQ_L3 的 CASF L2 逐靶点预测",
+   "source": "expansion_20261027/eval_casf_slim/predictions.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_e2_baseline_contrasts.json",
+   "category": "evidence",
+   "sha256": "49fae51185ddd2ad984594aa9e75703b216d44f15f61a3b4afbd8353e323aa68",
+   "bytes": 28333,
+   "proves": "E2 与 GNINA/Vina/全部公开 GNN 的配对 cluster bootstrap",
+   "source": "expansion_20261027/eval_e2/baseline_contrasts.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_e2_metrics.json",
+   "category": "evidence",
+   "sha256": "8db877acf7dc7955cfcdbe3a43d9c84cce20a6045e238cf1ed441a5273e07d86",
+   "bytes": 11389,
+   "proves": "E2 全部指标、消融阶梯与内部对比",
+   "source": "expansion_20261027/eval_e2/metrics.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_e2_prediction_lock.json",
+   "category": "evidence",
+   "sha256": "77f53d29aa81678e870680500b17d0ff850fd7e097c70e8640cf994e980329d7",
+   "bytes": 6874,
+   "proves": "E2 预测锁：labels_read=false，n=405",
+   "source": "expansion_20261027/eval_e2/prediction_lock.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_e2_predictions.json",
+   "category": "evidence",
+   "sha256": "31cf6d650e0eaad08077a66419257539af85add6d85e525525ada5a594da6249",
+   "bytes": 2011334,
+   "proves": "逐例逐臂预测（锁定内容本体）",
+   "source": "expansion_20261027/eval_e2/predictions.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_e2_slim_metrics.json",
+   "category": "evidence",
+   "sha256": "654339954b5e7c8e53ac38b8201dea64c22685bb89ee919388b21bc8a5b15d3a",
+   "bytes": 9922,
+   "proves": "VQ_L3（251 维）在 E2 405 例上的指标、消融与基线配对检验",
+   "source": "expansion_20261027/eval_e2_slim/metrics.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_e2_slim_prediction_lock.json",
+   "category": "evidence",
+   "sha256": "281d3f5e0806560378c63f8b69060537922f0bf55636e00b873e6560f4653972",
+   "bytes": 5242,
+   "proves": "VQ_L3 的 E2 预测锁（labels_read=false）",
+   "source": "expansion_20261027/eval_e2_slim/prediction_lock.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/eval_e2_slim_predictions.json",
+   "category": "evidence",
+   "sha256": "ca7f1cb51819577316ae6b0423fae82e5de27e64b48b1c93d12ed8eece0c13c3",
+   "bytes": 1511384,
+   "proves": "VQ_L3 的 E2 逐例逐臂预测（锁定内容本体）",
+   "source": "expansion_20261027/eval_e2_slim/predictions.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/mechanism.json",
+   "category": "evidence",
+   "sha256": "98f1713b27f23bc9c93b5944139a88977d0b83030496ed99d80be4e51abb40e0",
+   "bytes": 9259,
+   "proves": "增益占比 / 秩正交性 / 单描述符 AUC（仅开发集）",
+   "source": "expansion_20261027/mechanism/mechanism.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/near_core_audit.md",
+   "category": "evidence",
+   "sha256": "d65d7ed2290f507d739731f971f853aebd6450666b70763b3372589741318c5d",
+   "bytes": 8173,
+   "proves": "近核 SAD 路由审计",
+   "source": "expansion_20261027/AUDIT_NEAR_CORE_ROUTE_ZH.md",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/stability.json",
+   "category": "evidence",
+   "sha256": "1ebe650801ea6863af2bb83d0293ce7f8b38ccfd452edb81db1bb331f862da8b",
+   "bytes": 4600,
+   "proves": "五次独立重划分的稳定性",
+   "source": "expansion_20261027/stability/stability.json",
+   "source_matches": true
+  },
+  {
+   "file": "evidence/strata_final.json",
+   "category": "evidence",
+   "sha256": "7b7f6dd440a2a1cf9abca7e10efaf7db70c928092ef665122cbb50585a20aec4",
+   "bytes": 7689,
+   "proves": "机制分层：量子增益集中在 Vina 排错的位姿池（两基准）",
+   "source": "expansion_20261027/strata_final.json",
+   "source_matches": true
+  },
+  {
+   "file": "reclaim_disk.py",
+   "category": "provenance",
+   "sha256": "a6be43782c80661fb225347a6cfa64b1658223ed02267cb38d5686817c65f971",
+   "bytes": 4946,
+   "proves": "磁盘回收脚本"
+  },
+  {
+   "file": "reclaim_residue.py",
+   "category": "provenance",
+   "sha256": "ef18656a07e2d45c8f885c784c4220650dc8aae3c222bf3d22187f525504d44e",
+   "bytes": 2264,
+   "proves": "残留回收脚本"
+  },
+  {
+   "file": "slides/README_SLIDES.md",
+   "category": "slides",
+   "sha256": "782d2bef245cd4604c151e8353b05a93dd99fcb8cbc462278b0956e1932f4207",
+   "bytes": 5057,
+   "proves": "幻灯片说明与重建步骤"
+  },
+  {
+   "file": "slides/all_text.txt",
+   "category": "slides",
+   "sha256": "34252bc84024c99ce58721679764d442d4fd656a0174f6bf53d9ecd38052cbba",
+   "bytes": 29272,
+   "proves": "幻灯片全文（供检索与校对）"
+  },
+  {
+   "file": "slides/assets/fig_ablation.png",
+   "category": "slides",
+   "sha256": "ebf63a4a655e3e80d49faaf25f553ce928f9933ed82844388a2ff45ee28c0548",
+   "bytes": 78912,
+   "proves": "插图：消融"
+  },
+  {
+   "file": "slides/assets/fig_benchmarks.png",
+   "category": "slides",
+   "sha256": "b6a024c223a2c04e79fbab6388594f025cd9927e77305e722c5d75f74f6665ba",
+   "bytes": 127059,
+   "proves": "插图：基准对比"
+  },
+  {
+   "file": "slides/assets/fig_drop.png",
+   "category": "slides",
+   "sha256": "96e8fd634b7e6fdf366a220848d165e4fe5ef0fa50f40f3ea71a24059d53e6cb",
+   "bytes": 112737,
+   "proves": "插图：性能落差"
+  },
+  {
+   "file": "slides/build_deck.py",
+   "category": "slides",
+   "sha256": "68b6ead00a4bf53bbfaa122e3271608483e0313032941cd1dc29b803dbb7bf33",
+   "bytes": 67370,
+   "proves": "幻灯片构建脚本"
+  },
+  {
+   "file": "slides/deck_lib.py",
+   "category": "slides",
+   "sha256": "515540f8eac8333039770c798a422b4fefe75865eb38a6fe20f8950b4a9c76b9",
+   "bytes": 14856,
+   "proves": "幻灯片布局库"
+  },
+  {
+   "file": "slides/make_figures.py",
+   "category": "slides",
+   "sha256": "7eb7bc2473376e607cd0698d5e58c7103ce918a659599d3942ac28507db0f38e",
+   "bytes": 6988,
+   "proves": "幻灯片插图脚本"
+  },
+  {
+   "file": "slides/quantum_pose_rescoring_20261028.pdf",
+   "category": "slides",
+   "sha256": "1a6a07da4db5f6b3f9b632b52ea9f1d8653d05f66bf88433473c2503755b2acd",
+   "bytes": 882353,
+   "proves": "幻灯片 PDF（交付版）"
+  },
+  {
+   "file": "slides/quantum_pose_rescoring_20261028.pptx",
+   "category": "slides",
+   "sha256": "ea7ff6f5bb051521f076aab7b6db1def100f4ad3805f1e6c5091accf574a5da0",
+   "bytes": 395407,
+   "proves": "幻灯片 PPTX（可编辑源）"
+  },
+  {
+   "file": "slides/render/bbox.xml",
+   "category": "slides",
+   "sha256": "2cb691fb19cb962d6fb1b9ab5348baeedf5bd00fd36d714a590858aa68b64f2c",
+   "bytes": 173849,
+   "proves": "渲染边界框（排版中间产物）"
+  },
+  {
+   "file": "slides/render/quantum_pose_rescoring_20261028.pdf",
+   "category": "slides",
+   "sha256": "1a6a07da4db5f6b3f9b632b52ea9f1d8653d05f66bf88433473c2503755b2acd",
+   "bytes": 882353,
+   "proves": "幻灯片渲染副本"
+  },
+  {
+   "file": "slides/speaker_notes.md",
+   "category": "slides",
+   "sha256": "255b167412fcfa8dfcb0465ee9584773087afe7cc2cf1f7633d9a77d41683ccf",
+   "bytes": 21184,
+   "proves": "演讲稿"
+  }
+ ]
+}

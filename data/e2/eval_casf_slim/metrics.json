@@ -1,0 +1,111 @@
+{
+ "n": 285,
+ "clusters": 58,
+ "metrics": {
+  "VQ_L3": {
+   "top1": 248,
+   "pct": 87.02,
+   "strict_top1": 247,
+   "top3": 272,
+   "macro": 86.95,
+   "fallbacks": 73
+  },
+  "Vina": {
+   "top1": 243,
+   "pct": 85.26,
+   "strict_top1": 242,
+   "top3": 268,
+   "macro": 85.43,
+   "fallbacks": 0
+  },
+  "VG2QI": {
+   "top1": 255,
+   "pct": 89.47,
+   "strict_top1": 253,
+   "top3": 274,
+   "macro": 89.45,
+   "fallbacks": 73
+  },
+  "VG2Q": {
+   "top1": 255,
+   "pct": 89.47,
+   "strict_top1": 254,
+   "top3": 275,
+   "macro": 89.45,
+   "fallbacks": 73
+  },
+  "VG2": {
+   "top1": 254,
+   "pct": 89.12,
+   "strict_top1": 252,
+   "top3": 273,
+   "macro": 89.11,
+   "fallbacks": 73
+  },
+  "VG": {
+   "top1": 246,
+   "pct": 86.32,
+   "strict_top1": 244,
+   "top3": 269,
+   "macro": 86.26,
+   "fallbacks": 73
+  }
+ },
+ "contrasts": {
+  "VQ_L3 - Vina": {
+   "delta_pp": 1.75,
+   "ci95": [
+    -1.77,
+    5.32
+   ],
+   "p": 0.4478,
+   "rescued": 14,
+   "broke": 9
+  },
+  "VQ_L3 - VG2QI": {
+   "delta_pp": -2.46,
+   "ci95": [
+    -5.05,
+    -0.34
+   ],
+   "p": 0.0966,
+   "rescued": 1,
+   "broke": 8
+  },
+  "VQ_L3 - VG2Q": {
+   "delta_pp": -2.46,
+   "ci95": [
+    -4.83,
+    -0.35
+   ],
+   "p": 0.0639,
+   "rescued": 1,
+   "broke": 8
+  },
+  "VQ_L3 - VG2": {
+   "delta_pp": -2.11,
+   "ci95": [
+    -5.19,
+    0.69
+   ],
+   "p": 0.2508,
+   "rescued": 3,
+   "broke": 9
+  },
+  "VQ_L3 - VG": {
+   "delta_pp": 0.7,
+   "ci95": [
+    -1.1,
+    2.74
+   ],
+   "p": 0.73175,
+   "rescued": 6,
+   "broke": 4
+  }
+ },
+ "fallbacks": 73,
+ "prediction_lock_sha256": "dd2d6a8b63c43e780176072eb89c26093546c200a262c8606eb84d2315c30da8",
+ "labels_read_after_lock": true,
+ "no_crystal_in_pool": true,
+ "reference_arms": "VG2QI/VG2Q/VG2/VG read from the frozen eval_casf/predictions.json"
+}

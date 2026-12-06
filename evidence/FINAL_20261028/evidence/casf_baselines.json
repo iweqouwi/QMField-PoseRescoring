@@ -1,0 +1,318 @@
+{
+ "n": 285,
+ "clusters": 58,
+ "metrics": {
+  "V": {
+   "top1": 234,
+   "n": 285,
+   "pct": 82.11,
+   "macro": 82.27
+  },
+  "VG": {
+   "top1": 246,
+   "n": 285,
+   "pct": 86.32,
+   "macro": 86.26
+  },
+  "VG2": {
+   "top1": 254,
+   "n": 285,
+   "pct": 89.12,
+   "macro": 89.11
+  },
+  "VG2Q": {
+   "top1": 255,
+   "n": 285,
+   "pct": 89.47,
+   "macro": 89.45
+  },
+  "VG2QI": {
+   "top1": 255,
+   "n": 285,
+   "pct": 89.47,
+   "macro": 89.45
+  },
+  "VG2Q_shuffle": {
+   "top1": 254,
+   "n": 285,
+   "pct": 89.12,
+   "macro": 89.11
+  },
+  "VG2Q_zero": {
+   "top1": 254,
+   "n": 285,
+   "pct": 89.12,
+   "macro": 89.11
+  },
+  "VGQ": {
+   "top1": 251,
+   "n": 285,
+   "pct": 88.07,
+   "macro": 88.07
+  },
+  "VQ": {
+   "top1": 242,
+   "n": 285,
+   "pct": 84.91,
+   "macro": 84.89
+  },
+  "VR": {
+   "top1": 244,
+   "n": 285,
+   "pct": 85.61,
+   "macro": 85.72
+  },
+  "VRQ": {
+   "top1": 254,
+   "n": 285,
+   "pct": 89.12,
+   "macro": 89.11
+  },
+  "Vina": {
+   "top1": 243,
+   "n": 285,
+   "pct": 85.26,
+   "macro": 85.43
+  },
+  "GNINA CNNscore": {
+   "top1": 257,
+   "n": 285,
+   "pct": 90.18,
+   "macro": 90.14
+  },
+  "GenScore single": {
+   "top1": 250,
+   "n": 285,
+   "pct": 87.72,
+   "macro": 87.91
+  },
+  "GenScore ensemble (3)": {
+   "top1": 260,
+   "n": 285,
+   "pct": 91.23,
+   "macro": 91.36
+  },
+  "RTMScore single": {
+   "top1": 253,
+   "n": 285,
+   "pct": 88.77,
+   "macro": 88.86
+  },
+  "RTMScore ensemble (3)": {
+   "top1": 256,
+   "n": 285,
+   "pct": 89.82,
+   "macro": 89.98
+  },
+  "PIGNet single": {
+   "top1": 250,
+   "n": 285,
+   "pct": 87.72,
+   "macro": 87.87
+  },
+  "PIGNet2 single": {
+   "top1": 208,
+   "n": 285,
+   "pct": 72.98,
+   "macro": 72.25
+  },
+  "PIGNet2 ensemble (4)": {
+   "top1": 220,
+   "n": 285,
+   "pct": 77.19,
+   "macro": 76.17
+  }
+ },
+ "contrasts_vs_VG2Q": {
+  "V": {
+   "delta_pp": 7.37,
+   "ci95": [
+    3.87,
+    11.27
+   ],
+   "p": 0.0004,
+   "rescued": 23,
+   "broke": 2
+  },
+  "VG": {
+   "delta_pp": 3.16,
+   "ci95": [
+    1.4,
+    5.21
+   ],
+   "p": 0.00385,
+   "rescued": 10,
+   "broke": 1
+  },
+  "VG2": {
+   "delta_pp": 0.35,
+   "ci95": [
+    -1.43,
+    2.16
+   ],
+   "p": 1.0,
+   "rescued": 4,
+   "broke": 3
+  },
+  "VG2QI": {
+   "delta_pp": 0.0,
+   "ci95": [
+    -1.05,
+    1.05
+   ],
+   "p": 1.0,
+   "rescued": 1,
+   "broke": 1
+  },
+  "VG2Q_shuffle": {
+   "delta_pp": 0.35,
+   "ci95": [
+    -1.44,
+    2.15
+   ],
+   "p": 1.0,
+   "rescued": 4,
+   "broke": 3
+  },
+  "VG2Q_zero": {
+   "delta_pp": 0.35,
+   "ci95": [
+    -1.43,
+    2.16
+   ],
+   "p": 1.0,
+   "rescued": 4,
+   "broke": 3
+  },
+  "VGQ": {
+   "delta_pp": 1.4,
+   "ci95": [
+    -0.35,
+    3.48
+   ],
+   "p": 0.31085,
+   "rescued": 5,
+   "broke": 1
+  },
+  "VQ": {
+   "delta_pp": 4.56,
+   "ci95": [
+    1.74,
+    7.89
+   ],
+   "p": 0.00475,
+   "rescued": 15,
+   "broke": 2
+  },
+  "VR": {
+   "delta_pp": 3.86,
+   "ci95": [
+    0.7,
+    7.33
+   ],
+   "p": 0.0423,
+   "rescued": 14,
+   "broke": 3
+  },
+  "VRQ": {
+   "delta_pp": 0.35,
+   "ci95": [
+    -1.43,
+    2.15
+   ],
+   "p": 1.0,
+   "rescued": 4,
+   "broke": 3
+  },
+  "Vina": {
+   "delta_pp": 4.21,
+   "ci95": [
+    1.38,
+    7.39
+   ],
+   "p": 0.01425,
+   "rescued": 15,
+   "broke": 3
+  },
+  "GNINA CNNscore": {
+   "delta_pp": -0.7,
+   "ci95": [
+    -4.5,
+    3.25
+   ],
+   "p": 0.8609,
+   "rescued": 13,
+   "broke": 15
+  },
+  "GenScore single": {
+   "delta_pp": 1.75,
+   "ci95": [
+    -3.27,
+    6.93
+   ],
+   "p": 0.595,
+   "rescued": 23,
+   "broke": 18
+  },
+  "GenScore ensemble (3)": {
+   "delta_pp": -1.75,
+   "ci95": [
+    -5.26,
+    1.7
+   ],
+   "p": 0.429,
+   "rescued": 12,
+   "broke": 17
+  },
+  "RTMScore single": {
+   "delta_pp": 0.7,
+   "ci95": [
+    -3.25,
+    4.69
+   ],
+   "p": 0.8685,
+   "rescued": 19,
+   "broke": 17
+  },
+  "RTMScore ensemble (3)": {
+   "delta_pp": -0.35,
+   "ci95": [
+    -4.2,
+    3.45
+   ],
+   "p": 1.0,
+   "rescued": 16,
+   "broke": 17
+  },
+  "PIGNet single": {
+   "delta_pp": 1.75,
+   "ci95": [
+    -1.76,
+    5.34
+   ],
+   "p": 0.43995,
+   "rescued": 19,
+   "broke": 14
+  },
+  "PIGNet2 single": {
+   "delta_pp": 16.49,
+   "ci95": [
+    11.56,
+    21.53
+   ],
+   "p": 0.0,
+   "rescued": 53,
+   "broke": 6
+  },
+  "PIGNet2 ensemble (4)": {
+   "delta_pp": 12.28,
+   "ci95": [
+    7.02,
+    18.09
+   ],
+   "p": 5e-05,
+   "rescued": 41,
+   "broke": 6
+  }
+ }
+}

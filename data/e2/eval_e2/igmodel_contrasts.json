@@ -1,0 +1,295 @@
+{
+ "coverage": {
+  "igmodel": 404,
+  "gnina": 405,
+  "n": 405
+ },
+ "full": {
+  "n": 405,
+  "clusters": 358,
+  "metrics": {
+   "V": {
+    "top1": 234,
+    "pct": 57.78,
+    "macro": 58.05
+   },
+   "VG": {
+    "top1": 276,
+    "pct": 68.15,
+    "macro": 68.62
+   },
+   "VG2": {
+    "top1": 269,
+    "pct": 66.42,
+    "macro": 66.9
+   },
+   "VG2Q": {
+    "top1": 284,
+    "pct": 70.12,
+    "macro": 70.07
+   },
+   "VG2QI": {
+    "top1": 280,
+    "pct": 69.14,
+    "macro": 69.27
+   },
+   "VG2Q_shuffle": {
+    "top1": 272,
+    "pct": 67.16,
+    "macro": 67.46
+   },
+   "VG2Q_zero": {
+    "top1": 269,
+    "pct": 66.42,
+    "macro": 66.9
+   },
+   "VGQ": {
+    "top1": 282,
+    "pct": 69.63,
+    "macro": 69.74
+   },
+   "VQ": {
+    "top1": 264,
+    "pct": 65.19,
+    "macro": 65.04
+   },
+   "VR": {
+    "top1": 258,
+    "pct": 63.7,
+    "macro": 63.92
+   },
+   "VRQ": {
+    "top1": 272,
+    "pct": 67.16,
+    "macro": 67.32
+   },
+   "Vina": {
+    "top1": 221,
+    "pct": 54.57,
+    "macro": 54.8
+   },
+   "GNINA CNNscore": {
+    "top1": 307,
+    "pct": 75.8,
+    "macro": 76.3
+   },
+   "IGModel (pred-RMSD, argmin)": {
+    "top1": 237,
+    "pct": 58.52,
+    "macro": 59.08
+   },
+   "IGModel (pred-pKd, argmax)": {
+    "top1": 186,
+    "pct": 45.93,
+    "macro": 46.18
+   }
+  },
+  "contrasts": {
+   "VG2QI - IGModel (pred-RMSD, argmin)": {
+    "delta_pp": 10.62,
+    "ci95": [
+     6.05,
+     15.16
+    ],
+    "p": 0.0,
+    "ref_only": 67,
+    "other_only": 24
+   },
+   "VG2QI - IGModel (pred-pKd, argmax)": {
+    "delta_pp": 23.21,
+    "ci95": [
+     16.87,
+     29.44
+    ],
+    "p": 0.0,
+    "ref_only": 139,
+    "other_only": 45
+   },
+   "IGModel (pred-RMSD, argmin) - VG2QI": {
+    "delta_pp": -10.62,
+    "ci95": [
+     -15.16,
+     -6.05
+    ],
+    "p": 0.0,
+    "ref_only": 24,
+    "other_only": 67
+   },
+   "IGModel (pred-RMSD, argmin) - Vina": {
+    "delta_pp": 3.95,
+    "ci95": [
+     1.71,
+     6.4
+    ],
+    "p": 0.00165,
+    "ref_only": 19,
+    "other_only": 3
+   },
+   "IGModel (pred-RMSD, argmin) - GNINA CNNscore": {
+    "delta_pp": -17.28,
+    "ci95": [
+     -22.52,
+     -12.04
+    ],
+    "p": 0.0,
+    "ref_only": 26,
+    "other_only": 96
+   },
+   "IGModel (pred-RMSD, argmin) - VG2Q": {
+    "delta_pp": -11.6,
+    "ci95": [
+     -16.17,
+     -7.09
+    ],
+    "p": 0.0,
+    "ref_only": 22,
+    "other_only": 69
+   }
+  }
+ },
+ "unseen": {
+  "n": 314,
+  "clusters": 280,
+  "metrics": {
+   "V": {
+    "top1": 180,
+    "pct": 57.32,
+    "macro": 58.15
+   },
+   "VG": {
+    "top1": 215,
+    "pct": 68.47,
+    "macro": 68.99
+   },
+   "VG2": {
+    "top1": 207,
+    "pct": 65.92,
+    "macro": 66.49
+   },
+   "VG2Q": {
+    "top1": 217,
+    "pct": 69.11,
+    "macro": 69.17
+   },
+   "VG2QI": {
+    "top1": 214,
+    "pct": 68.15,
+    "macro": 68.27
+   },
+   "VG2Q_shuffle": {
+    "top1": 211,
+    "pct": 67.2,
+    "macro": 67.56
+   },
+   "VG2Q_zero": {
+    "top1": 207,
+    "pct": 65.92,
+    "macro": 66.49
+   },
+   "VGQ": {
+    "top1": 219,
+    "pct": 69.75,
+    "macro": 70.06
+   },
+   "VQ": {
+    "top1": 202,
+    "pct": 64.33,
+    "macro": 64.17
+   },
+   "VR": {
+    "top1": 196,
+    "pct": 62.42,
+    "macro": 62.92
+   },
+   "VRQ": {
+    "top1": 206,
+    "pct": 65.61,
+    "macro": 65.77
+   },
+   "Vina": {
+    "top1": 164,
+    "pct": 52.23,
+    "macro": 52.92
+   },
+   "GNINA CNNscore": {
+    "top1": 233,
+    "pct": 74.2,
+    "macro": 74.76
+   },
+   "IGModel (pred-RMSD, argmin)": {
+    "top1": 180,
+    "pct": 57.32,
+    "macro": 57.92
+   },
+   "IGModel (pred-pKd, argmax)": {
+    "top1": 142,
+    "pct": 45.22,
+    "macro": 45.6
+   }
+  },
+  "contrasts": {
+   "VG2QI - IGModel (pred-RMSD, argmin)": {
+    "delta_pp": 10.83,
+    "ci95": [
+     5.7,
+     15.96
+    ],
+    "p": 0.0,
+    "ref_only": 53,
+    "other_only": 19
+   },
+   "VG2QI - IGModel (pred-pKd, argmax)": {
+    "delta_pp": 22.93,
+    "ci95": [
+     15.86,
+     29.94
+    ],
+    "p": 0.0,
+    "ref_only": 108,
+    "other_only": 36
+   },
+   "IGModel (pred-RMSD, argmin) - VG2QI": {
+    "delta_pp": -10.83,
+    "ci95": [
+     -15.96,
+     -5.7
+    ],
+    "p": 0.0,
+    "ref_only": 19,
+    "other_only": 53
+   },
+   "IGModel (pred-RMSD, argmin) - Vina": {
+    "delta_pp": 5.1,
+    "ci95": [
+     2.64,
+     7.79
+    ],
+    "p": 0.00015,
+    "ref_only": 16,
+    "other_only": 0
+   },
+   "IGModel (pred-RMSD, argmin) - GNINA CNNscore": {
+    "delta_pp": -16.88,
+    "ci95": [
+     -22.9,
+     -10.86
+    ],
+    "p": 0.0,
+    "ref_only": 21,
+    "other_only": 74
+   },
+   "IGModel (pred-RMSD, argmin) - VG2Q": {
+    "delta_pp": -11.78,
+    "ci95": [
+     -17.08,
+     -6.56
+    ],
+    "p": 0.0,
+    "ref_only": 18,
+    "other_only": 55
+   }
+  }
+ },
+ "prediction_lock_sha256": "31cf6d650e0eaad08077a66419257539af85add6d85e525525ada5a594da6249",
+ "note": "IGModel scored with the official checkpoint on the frozen E2 inputs; pose selection by argmin(predicted RMSD); labels read after scoring."
+}

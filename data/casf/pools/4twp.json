@@ -1,0 +1,979 @@
+{
+  "case_id": "4twp",
+  "identity": {
+    "decoys": "01cc71e3ce7b9fdc71776987500b8102f611907410c6e61569750ea0e80f6851",
+    "arrays": "41f895afab3c754edccca2883e4c75aa8289efe6b48225e0590a1b6223e3f14f",
+    "sidecar": "f824dd6885348b3a9a81d0c53d0ed62fc4b7c5d47d9fcdd2e3350dac1842b224",
+    "version": "casf-official-v1"
+  },
+  "source": "casf_docking_power_260",
+  "official": {
+    "n_blocks": 92,
+    "n_scored": 92,
+    "hit_excl": true,
+    "hit_incl": true,
+    "top1": {
+      "name": "4twp_171",
+      "energy": -9.525,
+      "rmsd": 0.87
+    },
+    "best_decoy_rmsd": 0.7,
+    "n_decoys_within_2a": 20,
+    "native_energy": -8.651,
+    "native_name": "4twp_ligand",
+    "native_from_coreset": true
+  },
+  "mapping": {
+    "decoy_block0": {
+      "n_atoms": 46,
+      "n_amber": 46,
+      "element_sequence": true,
+      "bond_graph": true,
+      "ref_max_heavy_displacement_angs": 18.198970959969763,
+      "ref_median_heavy_displacement_angs": 10.311639190883579
+    },
+    "crystal": {
+      "n_atoms": 46,
+      "n_amber": 46,
+      "element_sequence": true,
+      "bond_graph": true,
+      "ref_max_heavy_displacement_angs": 0.38362437470335986,
+      "ref_median_heavy_displacement_angs": 0.14508051255236762
+    }
+  },
+  "supported": true,
+  "candidates": [
+    {
+      "pose_id": "4twp_101",
+      "raw_id": "4twp_101",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.14,
+      "vina_kcal_mol": -5.841,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_101.npy",
+      "coords_sha256": "aedf01547a9e289e896280b64ede10427e58fe6623ba29129e6da02300a5c4c8"
+    },
+    {
+      "pose_id": "4twp_102",
+      "raw_id": "4twp_102",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.98,
+      "vina_kcal_mol": -6.329,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_102.npy",
+      "coords_sha256": "5eee05ef30c33737a88336eabd87ab03fb1697114a2f3592c71bc58b5ef0d863"
+    },
+    {
+      "pose_id": "4twp_106",
+      "raw_id": "4twp_106",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.26,
+      "vina_kcal_mol": -7.324,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_106.npy",
+      "coords_sha256": "ff38a2519bf05541dc30f3e772c4946dc73db64f08956da2fdcc40347f6c8e64"
+    },
+    {
+      "pose_id": "4twp_109",
+      "raw_id": "4twp_109",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.72,
+      "vina_kcal_mol": -8.896,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_109.npy",
+      "coords_sha256": "b89da928f7dac07f083e87d167f65b522c861e1c9015b6c5281977d75f31ab02"
+    },
+    {
+      "pose_id": "4twp_129",
+      "raw_id": "4twp_129",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.67,
+      "vina_kcal_mol": -5.981,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_129.npy",
+      "coords_sha256": "9440e6e63d38b1fc8b9345de16d8f2b4af87b2c67fbc4115403879d9f539ebba"
+    },
+    {
+      "pose_id": "4twp_164",
+      "raw_id": "4twp_164",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.9,
+      "vina_kcal_mol": -6.49,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_164.npy",
+      "coords_sha256": "afe4be3459f92cd854a31591df50f498c1cceda69186633e050b2a30037d63f9"
+    },
+    {
+      "pose_id": "4twp_171",
+      "raw_id": "4twp_171",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.87,
+      "vina_kcal_mol": -9.525,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_171.npy",
+      "coords_sha256": "fb138d802f7fa40835cdd72dfda1806e42a917f06e14290fb1fe6f0275c60097"
+    },
+    {
+      "pose_id": "4twp_175",
+      "raw_id": "4twp_175",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.04,
+      "vina_kcal_mol": -7.382,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_175.npy",
+      "coords_sha256": "fdc3dece818c3506c419b8323d5c1c9c7a4be894b744c34937f0fa39e4738cea"
+    },
+    {
+      "pose_id": "4twp_203",
+      "raw_id": "4twp_203",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.36,
+      "vina_kcal_mol": -5.825,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_203.npy",
+      "coords_sha256": "6353f427ad56ff670e8b308ff51e0f50494589b3813c4a27b092921c7acbf1ba"
+    },
+    {
+      "pose_id": "4twp_222",
+      "raw_id": "4twp_222",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.06,
+      "vina_kcal_mol": -5.633,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_222.npy",
+      "coords_sha256": "1eb4edb243e423c0eb11f8d4688b5889b27e9f2d341643135c9bd6377e6f51bb"
+    },
+    {
+      "pose_id": "4twp_241",
+      "raw_id": "4twp_241",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.22,
+      "vina_kcal_mol": -5.827,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_241.npy",
+      "coords_sha256": "a9e00e30aadf91969d1abdd1409560be1e0bf70a021dd840529cd90b1685d2b0"
+    },
+    {
+      "pose_id": "4twp_277",
+      "raw_id": "4twp_277",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.99,
+      "vina_kcal_mol": -5.554,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_277.npy",
+      "coords_sha256": "18ce5018e07a7a55a30b9142e61d0a1e5443c1e3cfd4fff6cd4aad79bb815da3"
+    },
+    {
+      "pose_id": "4twp_284",
+      "raw_id": "4twp_284",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.91,
+      "vina_kcal_mol": -6.911,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_284.npy",
+      "coords_sha256": "0387bbee765fecf80bd3b0070a61a2ac22b9a3f0d74925a4553987e88a99a34b"
+    },
+    {
+      "pose_id": "4twp_3",
+      "raw_id": "4twp_3",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.61,
+      "vina_kcal_mol": -6.584,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_3.npy",
+      "coords_sha256": "9f77bff5801beebbb122e319485b9b6d9721a5809088b0cd6bf5e06e36d102a5"
+    },
+    {
+      "pose_id": "4twp_323",
+      "raw_id": "4twp_323",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.86,
+      "vina_kcal_mol": -7.195,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_323.npy",
+      "coords_sha256": "8135bb8f6c4e511bffb0dc01ad78c11bc7b7d793b11f9770fc760a1cfc2ba8a8"
+    },
+    {
+      "pose_id": "4twp_327",
+      "raw_id": "4twp_327",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.62,
+      "vina_kcal_mol": -7.536,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_327.npy",
+      "coords_sha256": "9ed4ed0a15249e0ab085adc295532e1fef6bf94fce06c1f7517bd625cf12aa45"
+    },
+    {
+      "pose_id": "4twp_341",
+      "raw_id": "4twp_341",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.1,
+      "vina_kcal_mol": -7.374,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_341.npy",
+      "coords_sha256": "7ab1a5ffab7f93f432b47e4bd62ffed6cdf646ff13b5e6eba15f9a9049036b66"
+    },
+    {
+      "pose_id": "4twp_352",
+      "raw_id": "4twp_352",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.95,
+      "vina_kcal_mol": -8.732,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_352.npy",
+      "coords_sha256": "c2138cbce9ffa7795c4e1cd3ef3384b544f13b3e5f41c82897b44c1d2f5fe44c"
+    },
+    {
+      "pose_id": "4twp_358",
+      "raw_id": "4twp_358",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.8,
+      "vina_kcal_mol": -8.46,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_358.npy",
+      "coords_sha256": "c9080ce4d97ee19db68b92808d76b7b9a00957dd140a01e88ea66fc942e6116b"
+    },
+    {
+      "pose_id": "4twp_36",
+      "raw_id": "4twp_36",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.31,
+      "vina_kcal_mol": -7.297,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_36.npy",
+      "coords_sha256": "d2c785ede660444a667d85e2afac7fc4ae558d501fb8e582b861c73be8e4eff9"
+    },
+    {
+      "pose_id": "4twp_378",
+      "raw_id": "4twp_378",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.06,
+      "vina_kcal_mol": -9.163,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_378.npy",
+      "coords_sha256": "a0d41d027df548b1dd3201e60f3c3508d9c274f95aadd9ad726a3f837340dce5"
+    },
+    {
+      "pose_id": "4twp_379",
+      "raw_id": "4twp_379",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.76,
+      "vina_kcal_mol": -9.498,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_379.npy",
+      "coords_sha256": "4d3b8e39cf4b87a914b163493ca3029bc66dc83f82140023ec367a5181b562dd"
+    },
+    {
+      "pose_id": "4twp_394",
+      "raw_id": "4twp_394",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.58,
+      "vina_kcal_mol": -8.203,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_394.npy",
+      "coords_sha256": "887a2ead103648f1e4a7b84aa1c24849f52f571e9c9765e75f72d198e9acd1b5"
+    },
+    {
+      "pose_id": "4twp_397",
+      "raw_id": "4twp_397",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.97,
+      "vina_kcal_mol": -8.584,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_397.npy",
+      "coords_sha256": "aa3ce6c88da14cd9fe60c3f405892610b9fe65038bb0cca35bc7386fc87372a0"
+    },
+    {
+      "pose_id": "4twp_418",
+      "raw_id": "4twp_418",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.71,
+      "vina_kcal_mol": 2.997,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_418.npy",
+      "coords_sha256": "8909369496107568a7da9d3595afa28af8b553425c103911b13cf4f10c668fbd"
+    },
+    {
+      "pose_id": "4twp_442",
+      "raw_id": "4twp_442",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.8,
+      "vina_kcal_mol": 11.891,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_442.npy",
+      "coords_sha256": "063d05b5e12117e2a18e4db00141e70071f8f1f164f34260a6caf855d466eb90"
+    },
+    {
+      "pose_id": "4twp_443",
+      "raw_id": "4twp_443",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.89,
+      "vina_kcal_mol": 18.072,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_443.npy",
+      "coords_sha256": "4bb0c701a81273de2724647695f14a46c2230a523b5350cae7247ad1534adcf5"
+    },
+    {
+      "pose_id": "4twp_454",
+      "raw_id": "4twp_454",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.92,
+      "vina_kcal_mol": -1.262,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_454.npy",
+      "coords_sha256": "cad870567b5f00d93cf05fcf28d9ae753ba96538e16476fe5e1b941a459f581f"
+    },
+    {
+      "pose_id": "4twp_455",
+      "raw_id": "4twp_455",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.34,
+      "vina_kcal_mol": 7.819,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_455.npy",
+      "coords_sha256": "0ccad5595f81bb02ee720567e82711d232eca48cfa155d8a53f9b6df948161b4"
+    },
+    {
+      "pose_id": "4twp_460",
+      "raw_id": "4twp_460",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.29,
+      "vina_kcal_mol": 5.587,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_460.npy",
+      "coords_sha256": "e409ac60eb66c535b4f290c68ed062208452335dd6e695874abd84e44aca06d4"
+    },
+    {
+      "pose_id": "4twp_467",
+      "raw_id": "4twp_467",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.74,
+      "vina_kcal_mol": 7.518,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_467.npy",
+      "coords_sha256": "0c0ce6ae3593a5877b0ecc0f89bc84b8013022bb1cd66a9d5ed3b37f8668f458"
+    },
+    {
+      "pose_id": "4twp_468",
+      "raw_id": "4twp_468",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.5,
+      "vina_kcal_mol": 14.777,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_468.npy",
+      "coords_sha256": "f60a08bee42bb4aa311b2613d079d4913c72c3029765391fe3a7436f0cecec6f"
+    },
+    {
+      "pose_id": "4twp_470",
+      "raw_id": "4twp_470",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.15,
+      "vina_kcal_mol": 28.748,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_470.npy",
+      "coords_sha256": "1f53843f2edcfd7a55a2c68c671a07eefa425518becb142fdd1c903df3e6a5c1"
+    },
+    {
+      "pose_id": "4twp_476",
+      "raw_id": "4twp_476",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.88,
+      "vina_kcal_mol": 7.389,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_476.npy",
+      "coords_sha256": "8ef9c18a8c55ac562929fa02a683460378d44ecea67653babd08da9ad8e46778"
+    },
+    {
+      "pose_id": "4twp_480",
+      "raw_id": "4twp_480",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.98,
+      "vina_kcal_mol": 4.013,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_480.npy",
+      "coords_sha256": "3a56afe799cf391032c4c43d49474541bb9e761da81a68fa93f8ba1b3e8f62d4"
+    },
+    {
+      "pose_id": "4twp_485",
+      "raw_id": "4twp_485",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.06,
+      "vina_kcal_mol": 7.684,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_485.npy",
+      "coords_sha256": "4881019ed9f7e7a6fc0ec098aa0687e64d7747f39c1f5f135f687b9cb67bc01b"
+    },
+    {
+      "pose_id": "4twp_486",
+      "raw_id": "4twp_486",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.35,
+      "vina_kcal_mol": 9.443,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_486.npy",
+      "coords_sha256": "7b6fb92140cd172a94bcedc6cff1c4900d3996c8109100533446528b7ff41512"
+    },
+    {
+      "pose_id": "4twp_487",
+      "raw_id": "4twp_487",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.16,
+      "vina_kcal_mol": 6.878,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_487.npy",
+      "coords_sha256": "9a37953e7515bad423a7fee35a95c3e8cca166ce712b0a122bf6c57fb9d3b33a"
+    },
+    {
+      "pose_id": "4twp_493",
+      "raw_id": "4twp_493",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.52,
+      "vina_kcal_mol": 17.332,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_493.npy",
+      "coords_sha256": "c062a22df06ecd5fa04d31cc25dfce1229cbab546c9a718b815aa696f684bde8"
+    },
+    {
+      "pose_id": "4twp_513",
+      "raw_id": "4twp_513",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.86,
+      "vina_kcal_mol": 4.253,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_513.npy",
+      "coords_sha256": "67d23592ce37f2f0416f122863372c9a6b1214d49d21e7bc271d50dc0536fdb8"
+    },
+    {
+      "pose_id": "4twp_517",
+      "raw_id": "4twp_517",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.76,
+      "vina_kcal_mol": 2.405,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_517.npy",
+      "coords_sha256": "40fce815f759b3e31c2e5ac88b17ca07fdecce765080f0a4ec76cc31513f0631"
+    },
+    {
+      "pose_id": "4twp_518",
+      "raw_id": "4twp_518",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.93,
+      "vina_kcal_mol": -0.496,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_518.npy",
+      "coords_sha256": "beb736ad2e4f4dd092b62682cea2b30a0aaa08177793324f0946e0e0ee5c1e4d"
+    },
+    {
+      "pose_id": "4twp_519",
+      "raw_id": "4twp_519",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.81,
+      "vina_kcal_mol": -3.833,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_519.npy",
+      "coords_sha256": "eac195c8482e0a72d75962c7766bddc36c297b0f4ab27e17252d2c462d8a9fb6"
+    },
+    {
+      "pose_id": "4twp_526",
+      "raw_id": "4twp_526",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.53,
+      "vina_kcal_mol": 4.503,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_526.npy",
+      "coords_sha256": "09498ecaee244358cdf9c4ec3c4b3584349d986731ff4ae411499cfc4a3570e6"
+    },
+    {
+      "pose_id": "4twp_53",
+      "raw_id": "4twp_53",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.7,
+      "vina_kcal_mol": -9.215,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_53.npy",
+      "coords_sha256": "7e2b5829a98d5c82a799177bb0edf0c65a522d49b0d1da68de153bbcf27a400d"
+    },
+    {
+      "pose_id": "4twp_531",
+      "raw_id": "4twp_531",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.14,
+      "vina_kcal_mol": 5.816,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_531.npy",
+      "coords_sha256": "c8ffd4b7c9ccd99ebd639aa32fbf26a1af5364c0f121dd058915545118bb69c2"
+    },
+    {
+      "pose_id": "4twp_535",
+      "raw_id": "4twp_535",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.44,
+      "vina_kcal_mol": -5.321,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_535.npy",
+      "coords_sha256": "e31f4b636403d9412d8a2842ac654ab065acac829be954535fc25d6eca222672"
+    },
+    {
+      "pose_id": "4twp_538",
+      "raw_id": "4twp_538",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.41,
+      "vina_kcal_mol": -2.016,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_538.npy",
+      "coords_sha256": "7fb8b614110998e1efd0c3691473770b3b033bc3d57c53413b2d534a82e4f766"
+    },
+    {
+      "pose_id": "4twp_542",
+      "raw_id": "4twp_542",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.23,
+      "vina_kcal_mol": 1.005,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_542.npy",
+      "coords_sha256": "32ee01f6035912bcaa083c1375533318214823083dc612b89e9845e21ca58e9f"
+    },
+    {
+      "pose_id": "4twp_550",
+      "raw_id": "4twp_550",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.68,
+      "vina_kcal_mol": -1.107,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_550.npy",
+      "coords_sha256": "ec293df9331980f771487356e05cd58b66f3af3c6772b86f0fd051b94b15bc18"
+    },
+    {
+      "pose_id": "4twp_555",
+      "raw_id": "4twp_555",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.25,
+      "vina_kcal_mol": -2.892,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_555.npy",
+      "coords_sha256": "f7d38ae3a4677c8c80d5158c63e227f46c64f6cbd44d820a0ba20ef6d5b2eabc"
+    },
+    {
+      "pose_id": "4twp_557",
+      "raw_id": "4twp_557",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.86,
+      "vina_kcal_mol": -0.784,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_557.npy",
+      "coords_sha256": "1df4a084c9ac8913d5c13a6790b2c4ebe1124bff78fb0bf513c64147444a0283"
+    },
+    {
+      "pose_id": "4twp_559",
+      "raw_id": "4twp_559",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.86,
+      "vina_kcal_mol": 0.028,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_559.npy",
+      "coords_sha256": "a953cd2e097a4f2d918d5fb6c704cd64aee803e1c4c79777de4013523751068f"
+    },
+    {
+      "pose_id": "4twp_564",
+      "raw_id": "4twp_564",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.36,
+      "vina_kcal_mol": 3.254,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_564.npy",
+      "coords_sha256": "6590547408dbc35f82488c0478520b3405ec022539f36ec8b33c43a2c27c3009"
+    },
+    {
+      "pose_id": "4twp_570",
+      "raw_id": "4twp_570",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.31,
+      "vina_kcal_mol": 9.948,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_570.npy",
+      "coords_sha256": "eda16889bc312b41640029d4ed0f1c08f5832882dcd371188f064a2027082d30"
+    },
+    {
+      "pose_id": "4twp_571",
+      "raw_id": "4twp_571",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.12,
+      "vina_kcal_mol": 9.439,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_571.npy",
+      "coords_sha256": "f0f7d492887db2333df6a34f99c0860f3f7ad6c4b5c239ab557f2b4bfc8d27e1"
+    },
+    {
+      "pose_id": "4twp_577",
+      "raw_id": "4twp_577",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.87,
+      "vina_kcal_mol": 4.407,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_577.npy",
+      "coords_sha256": "42b2b0b289bcc00c1e045ae5caa499b8f1cf518630cb43cf77e3841de47996f8"
+    },
+    {
+      "pose_id": "4twp_582",
+      "raw_id": "4twp_582",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.31,
+      "vina_kcal_mol": -0.036,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_582.npy",
+      "coords_sha256": "c61fef6cbd2f900895f28d8ddbb22e95e378b0945d27f9fb9d34cb9e032298d6"
+    },
+    {
+      "pose_id": "4twp_583",
+      "raw_id": "4twp_583",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.26,
+      "vina_kcal_mol": 10.039,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_583.npy",
+      "coords_sha256": "1b875b0212715dfbb21a07671e96250218a7d122af173427e1090dea8ad55c2b"
+    },
+    {
+      "pose_id": "4twp_585",
+      "raw_id": "4twp_585",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.93,
+      "vina_kcal_mol": 8.011,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_585.npy",
+      "coords_sha256": "e1b5613c00ede7033dac7418b2f086e7bf3066fa0b8bf4bb2648cd5bd470cc70"
+    },
+    {
+      "pose_id": "4twp_587",
+      "raw_id": "4twp_587",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 9.54,
+      "vina_kcal_mol": -0.967,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_587.npy",
+      "coords_sha256": "afd6f4392ebd723f7497706343a9b34b320200352b9b9d3972f1b6e3da2cf220"
+    },
+    {
+      "pose_id": "4twp_590",
+      "raw_id": "4twp_590",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.28,
+      "vina_kcal_mol": 3.459,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_590.npy",
+      "coords_sha256": "ff1097b6ceba0819d74d53acca2be81485336ccb22bf7d1d56e5678268b6ff49"
+    },
+    {
+      "pose_id": "4twp_591",
+      "raw_id": "4twp_591",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.14,
+      "vina_kcal_mol": 7.024,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_591.npy",
+      "coords_sha256": "d9e8a6bacd7c1d4c286870af5ca328034cf761f7b30fa6d719957218bf136a01"
+    },
+    {
+      "pose_id": "4twp_593",
+      "raw_id": "4twp_593",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.83,
+      "vina_kcal_mol": -0.303,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_593.npy",
+      "coords_sha256": "2653ca6dd5c6ab5573b3f56ed8d763372ac86f118812a9127d9cd12570b92fd3"
+    },
+    {
+      "pose_id": "4twp_596",
+      "raw_id": "4twp_596",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.57,
+      "vina_kcal_mol": 6.998,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_596.npy",
+      "coords_sha256": "07c019d2a988ccfd3aee4274061ba1b0c25f9f85013661b1a8a0c9e352ea970a"
+    },
+    {
+      "pose_id": "4twp_597",
+      "raw_id": "4twp_597",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.04,
+      "vina_kcal_mol": 8.351,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_597.npy",
+      "coords_sha256": "966e779f011a1bb21771fd0a73b2e6e9bfd759f427b0cd229b59ae015adf3efe"
+    },
+    {
+      "pose_id": "4twp_598",
+      "raw_id": "4twp_598",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.26,
+      "vina_kcal_mol": -0.871,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_598.npy",
+      "coords_sha256": "8eec04f4e26b358d803f94ee43b40cb489a8a3888a71bf70f6a3df239770b671"
+    },
+    {
+      "pose_id": "4twp_608",
+      "raw_id": "4twp_608",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.22,
+      "vina_kcal_mol": 0.585,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_608.npy",
+      "coords_sha256": "10012a7e004be52bba48107f3a63558e7cd56d77c3b14680f4c32bf917f5843b"
+    },
+    {
+      "pose_id": "4twp_614",
+      "raw_id": "4twp_614",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.23,
+      "vina_kcal_mol": -0.236,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_614.npy",
+      "coords_sha256": "5bee541f6b1459ff1c6e3828362ffbaf0134b58b8cf55e9a95e73d7611605490"
+    },
+    {
+      "pose_id": "4twp_634",
+      "raw_id": "4twp_634",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 1.72,
+      "vina_kcal_mol": 4.418,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_634.npy",
+      "coords_sha256": "5c8466885df6a90062435d7e075beb5f06e4c9c6bf39d43084098087abb081b7"
+    },
+    {
+      "pose_id": "4twp_637",
+      "raw_id": "4twp_637",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.05,
+      "vina_kcal_mol": 8.047,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_637.npy",
+      "coords_sha256": "e9313cbf9594cfc6fa1169862661b77ac114c718f62c6f73599bb38e0ff2698c"
+    },
+    {
+      "pose_id": "4twp_641",
+      "raw_id": "4twp_641",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.68,
+      "vina_kcal_mol": 6.171,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_641.npy",
+      "coords_sha256": "d4021cae9f5ed723a2481027112cc5052f8993b8c6b70b0a0816e8910f10e0bc"
+    },
+    {
+      "pose_id": "4twp_642",
+      "raw_id": "4twp_642",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.21,
+      "vina_kcal_mol": 11.905,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_642.npy",
+      "coords_sha256": "14baf4226c64ff4a0aa4668df1b76b4eb4308f10db3fd90a14b4dcd0a615496a"
+    },
+    {
+      "pose_id": "4twp_646",
+      "raw_id": "4twp_646",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.74,
+      "vina_kcal_mol": 11.687,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_646.npy",
+      "coords_sha256": "73cc8a42204cefef901a3eb676d8db8a13358786bb35b1d294fb8b1bdce1fec7"
+    },
+    {
+      "pose_id": "4twp_648",
+      "raw_id": "4twp_648",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.87,
+      "vina_kcal_mol": 0.099,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_648.npy",
+      "coords_sha256": "b57ad4437cdfbee993f2ddb5f93ccbb68047959fb7ac05a9cdb431a882f5fbc5"
+    },
+    {
+      "pose_id": "4twp_653",
+      "raw_id": "4twp_653",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.64,
+      "vina_kcal_mol": -0.32,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_653.npy",
+      "coords_sha256": "2addbf5fe2745ec2d57e572ebcda6161159f28aecdb91fd6302f9e74cf4b3ba4"
+    },
+    {
+      "pose_id": "4twp_654",
+      "raw_id": "4twp_654",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.63,
+      "vina_kcal_mol": 0.315,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_654.npy",
+      "coords_sha256": "543e78b6434f50d74fd000192db20a4ac7440eaecfbb128a94f1af522907a658"
+    },
+    {
+      "pose_id": "4twp_656",
+      "raw_id": "4twp_656",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.8,
+      "vina_kcal_mol": -1.242,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_656.npy",
+      "coords_sha256": "34fc56b1f5849983885117c963de215a817a2b699238484358c5739e6fda5525"
+    },
+    {
+      "pose_id": "4twp_663",
+      "raw_id": "4twp_663",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.82,
+      "vina_kcal_mol": 7.843,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_663.npy",
+      "coords_sha256": "b64ec16803ac7af224d4d80033de44d5a7016cb4e0052605167eacd0c403b943"
+    },
+    {
+      "pose_id": "4twp_664",
+      "raw_id": "4twp_664",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.14,
+      "vina_kcal_mol": -3.829,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_664.npy",
+      "coords_sha256": "f88ac7ba4fdc0196de23ef386b758c3f1982d391762c5c1f5c596f2fb72707de"
+    },
+    {
+      "pose_id": "4twp_669",
+      "raw_id": "4twp_669",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.51,
+      "vina_kcal_mol": 6.897,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_669.npy",
+      "coords_sha256": "7af24c1b9c152ef86680d0929a7b877d03e3ea7e9d4005bf58bf2f81193fd78b"
+    },
+    {
+      "pose_id": "4twp_673",
+      "raw_id": "4twp_673",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 4.51,
+      "vina_kcal_mol": -1.13,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_673.npy",
+      "coords_sha256": "1e027b3062a92a8f4038463caec533c4947062928b9752fc39609c74892dfb6e"
+    },
+    {
+      "pose_id": "4twp_678",
+      "raw_id": "4twp_678",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 7.84,
+      "vina_kcal_mol": 7.96,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_678.npy",
+      "coords_sha256": "2d15bfbbfa22f52ea78c4868f8a20faf2cabb68475325e9d4bbf89ba3a4f0d09"
+    },
+    {
+      "pose_id": "4twp_683",
+      "raw_id": "4twp_683",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.01,
+      "vina_kcal_mol": 10.108,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_683.npy",
+      "coords_sha256": "6d46d96f2e585ffbf4c36251917c447c354f0d2639edc6468f1f13c99592d331"
+    },
+    {
+      "pose_id": "4twp_684",
+      "raw_id": "4twp_684",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.46,
+      "vina_kcal_mol": 8.798,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_684.npy",
+      "coords_sha256": "b6efcbbd028633e49d20d3afbd1718431a1ce2d07ecc29d968030badf8da60e2"
+    },
+    {
+      "pose_id": "4twp_687",
+      "raw_id": "4twp_687",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 2.91,
+      "vina_kcal_mol": 4.253,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_687.npy",
+      "coords_sha256": "afaeb1040424436175b2b5a37a217dbb1f1cf03bbbfdbe05b8264af2b4365b43"
+    },
+    {
+      "pose_id": "4twp_692",
+      "raw_id": "4twp_692",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 6.11,
+      "vina_kcal_mol": 5.982,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_692.npy",
+      "coords_sha256": "77180e555348c28eb13a308f878f51309f25eb7755793871c5ec4e04ed3cb737"
+    },
+    {
+      "pose_id": "4twp_694",
+      "raw_id": "4twp_694",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 5.49,
+      "vina_kcal_mol": 4.669,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_694.npy",
+      "coords_sha256": "c6bc99c73c3836a6f275bc71c3b2333331ce597c7b92e41b44f79d1127a0ab0a"
+    },
+    {
+      "pose_id": "4twp_697",
+      "raw_id": "4twp_697",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 8.57,
+      "vina_kcal_mol": 6.769,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_697.npy",
+      "coords_sha256": "7780f4da397912ab9ddcd201a90d9d45b33963f1c990c6d7d3567561319b13b3"
+    },
+    {
+      "pose_id": "4twp_699",
+      "raw_id": "4twp_699",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 9.08,
+      "vina_kcal_mol": 8.499,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_699.npy",
+      "coords_sha256": "ec4537b98ece14c6f90fee2527ce4bf15580270ddf6d894e88df5f324f957e31"
+    },
+    {
+      "pose_id": "4twp_809",
+      "raw_id": "4twp_809",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 3.02,
+      "vina_kcal_mol": -4.489,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_809.npy",
+      "coords_sha256": "853642f181497bfa29c850c2ce925b23f3bd297994a21972ea8f9556d9248adf"
+    },
+    {
+      "pose_id": "4twp_899",
+      "raw_id": "4twp_899",
+      "layer": "decoy",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.84,
+      "vina_kcal_mol": -8.7,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_899.npy",
+      "coords_sha256": "6f72ebfdce95802ae6564fff03c101e06bf84b7b201e2f57a853a609284c76ad"
+    },
+    {
+      "pose_id": "4twp_ligand",
+      "raw_id": "4twp_ligand",
+      "layer": "crystal",
+      "status": "POSE_READY",
+      "rmsd_angs": 0.0,
+      "vina_kcal_mol": -8.651,
+      "coords_file": "/home/houkun/project/downstream_pose_v1/runs/20261013T150153Z_v1_on_casf_official/shadow/poses/4twp/4twp_ligand.npy",
+      "coords_sha256": "447db49fc039635de33333f459860dc56fac80c0d25f5cc8a13cf9f1f5b55fe5"
+    }
+  ],
+  "n_decoys": 92,
+  "n_crystal": 1
+}

@@ -1,0 +1,314 @@
+{
+ "salts": [
+  "stab-a",
+  "stab-b",
+  "stab-c",
+  "stab-d",
+  "stab-e"
+ ],
+ "arms": [
+  "VG2",
+  "VG2Q",
+  "VG2QI",
+  "VG2Q_shuffle",
+  "VG2Q_zero"
+ ],
+ "per_split": {
+  "VG2": {
+   "stab-a": {
+    "n": 1694,
+    "top1": 1266,
+    "pct": 74.73,
+    "macro": 71.18
+   },
+   "stab-b": {
+    "n": 1678,
+    "top1": 1198,
+    "pct": 71.39,
+    "macro": 69.04
+   },
+   "stab-c": {
+    "n": 1259,
+    "top1": 896,
+    "pct": 71.17,
+    "macro": 70.04
+   },
+   "stab-d": {
+    "n": 1734,
+    "top1": 1229,
+    "pct": 70.88,
+    "macro": 68.78
+   },
+   "stab-e": {
+    "n": 1676,
+    "top1": 1260,
+    "pct": 75.18,
+    "macro": 71.48
+   }
+  },
+  "VG2Q": {
+   "stab-a": {
+    "n": 1694,
+    "top1": 1293,
+    "pct": 76.33,
+    "macro": 70.17
+   },
+   "stab-b": {
+    "n": 1678,
+    "top1": 1258,
+    "pct": 74.97,
+    "macro": 72.41
+   },
+   "stab-c": {
+    "n": 1259,
+    "top1": 930,
+    "pct": 73.87,
+    "macro": 72.84
+   },
+   "stab-d": {
+    "n": 1734,
+    "top1": 1273,
+    "pct": 73.41,
+    "macro": 69.75
+   },
+   "stab-e": {
+    "n": 1676,
+    "top1": 1287,
+    "pct": 76.79,
+    "macro": 72.69
+   }
+  },
+  "VG2QI": {
+   "stab-a": {
+    "n": 1694,
+    "top1": 1286,
+    "pct": 75.91,
+    "macro": 70.19
+   },
+   "stab-b": {
+    "n": 1678,
+    "top1": 1246,
+    "pct": 74.26,
+    "macro": 71.5
+   },
+   "stab-c": {
+    "n": 1259,
+    "top1": 912,
+    "pct": 72.44,
+    "macro": 70.29
+   },
+   "stab-d": {
+    "n": 1734,
+    "top1": 1288,
+    "pct": 74.28,
+    "macro": 72.34
+   },
+   "stab-e": {
+    "n": 1676,
+    "top1": 1276,
+    "pct": 76.13,
+    "macro": 71.93
+   }
+  },
+  "VG2Q_shuffle": {
+   "stab-a": {
+    "n": 1694,
+    "top1": 1260,
+    "pct": 74.38,
+    "macro": 70.4
+   },
+   "stab-b": {
+    "n": 1678,
+    "top1": 1215,
+    "pct": 72.41,
+    "macro": 69.71
+   },
+   "stab-c": {
+    "n": 1259,
+    "top1": 895,
+    "pct": 71.09,
+    "macro": 69.36
+   },
+   "stab-d": {
+    "n": 1734,
+    "top1": 1231,
+    "pct": 70.99,
+    "macro": 69.11
+   },
+   "stab-e": {
+    "n": 1676,
+    "top1": 1257,
+    "pct": 75.0,
+    "macro": 71.02
+   }
+  },
+  "VG2Q_zero": {
+   "stab-a": {
+    "n": 1694,
+    "top1": 1266,
+    "pct": 74.73,
+    "macro": 71.18
+   },
+   "stab-b": {
+    "n": 1678,
+    "top1": 1198,
+    "pct": 71.39,
+    "macro": 69.04
+   },
+   "stab-c": {
+    "n": 1259,
+    "top1": 896,
+    "pct": 71.17,
+    "macro": 70.04
+   },
+   "stab-d": {
+    "n": 1734,
+    "top1": 1229,
+    "pct": 70.88,
+    "macro": 68.78
+   },
+   "stab-e": {
+    "n": 1676,
+    "top1": 1260,
+    "pct": 75.18,
+    "macro": 71.48
+   }
+  }
+ },
+ "contrasts": {
+  "VG2Q - VG2": {
+   "per_split": [
+    1.6,
+    3.58,
+    2.7,
+    2.53,
+    1.61
+   ],
+   "mean": 2.4,
+   "min": 1.6,
+   "max": 3.58,
+   "positive": "5/5",
+   "macro_per_split": [
+    -1.01,
+    3.37,
+    2.8,
+    0.97,
+    1.21
+   ],
+   "macro_mean": 1.47,
+   "macro_positive": "4/5"
+  },
+  "VG2QI - VG2": {
+   "per_split": [
+    1.18,
+    2.87,
+    1.27,
+    3.4,
+    0.95
+   ],
+   "mean": 1.93,
+   "min": 0.95,
+   "max": 3.4,
+   "positive": "5/5",
+   "macro_per_split": [
+    -0.99,
+    2.46,
+    0.25,
+    3.56,
+    0.45
+   ],
+   "macro_mean": 1.15,
+   "macro_positive": "4/5"
+  },
+  "VG2Q - VG2Q_shuffle": {
+   "per_split": [
+    1.95,
+    2.56,
+    2.78,
+    2.42,
+    1.79
+   ],
+   "mean": 2.3,
+   "min": 1.79,
+   "max": 2.78,
+   "positive": "5/5",
+   "macro_per_split": [
+    -0.23,
+    2.7,
+    3.48,
+    0.64,
+    1.67
+   ],
+   "macro_mean": 1.65,
+   "macro_positive": "4/5"
+  },
+  "VG2QI - VG2Q_shuffle": {
+   "per_split": [
+    1.53,
+    1.85,
+    1.35,
+    3.29,
+    1.13
+   ],
+   "mean": 1.83,
+   "min": 1.13,
+   "max": 3.29,
+   "positive": "5/5",
+   "macro_per_split": [
+    -0.21,
+    1.79,
+    0.93,
+    3.23,
+    0.91
+   ],
+   "macro_mean": 1.33,
+   "macro_positive": "4/5"
+  },
+  "VG2Q - VG2Q_zero": {
+   "per_split": [
+    1.6,
+    3.58,
+    2.7,
+    2.53,
+    1.61
+   ],
+   "mean": 2.4,
+   "min": 1.6,
+   "max": 3.58,
+   "positive": "5/5",
+   "macro_per_split": [
+    -1.01,
+    3.37,
+    2.8,
+    0.97,
+    1.21
+   ],
+   "macro_mean": 1.47,
+   "macro_positive": "4/5"
+  }
+ },
+ "hyper": {
+  "objective": "lambdarank",
+  "metric": "None",
+  "learning_rate": 0.035,
+  "num_leaves": 63,
+  "min_data_in_leaf": 100,
+  "lambda_l2": 5.0,
+  "feature_fraction": 0.85,
+  "bagging_fraction": 0.85,
+  "bagging_freq": 1,
+  "max_bin": 63,
+  "lambdarank_truncation_level": 3,
+  "label_gain": [
+   0,
+   1
+  ],
+  "num_threads": 96,
+  "verbosity": -1,
+  "deterministic": true,
+  "force_col_wise": true
+ },
+ "rounds": 1000,
+ "seed": 42,
+ "note": "development cases only; whole 40% receptor clusters assigned to one role; 585 test never touched"
+}
